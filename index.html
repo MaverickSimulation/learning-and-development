@@ -154,6 +154,21 @@
         opacity: 0.12;
         pointer-events: none;
       }
+      .hdr-special {
+        box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.16);
+      }
+      .hdr-special::before {
+        content: "";
+        position: absolute;
+        inset: 0;
+        background: radial-gradient(
+          circle at 22% 24%,
+          rgba(255, 255, 255, 0.2),
+          transparent 40%
+        );
+        opacity: 0.7;
+        pointer-events: none;
+      }
       .hdr-ico {
         position: absolute;
         right: 2.5rem;
@@ -644,8 +659,7 @@
         flex-shrink: 0;
         font-family: var(--fb);
       }
-      .ai-cc {
-      }
+      /* removed empty .ai-cc ruleset to avoid lint warnings */
       .ai-n {
         font-size: 13px;
         font-weight: 600;
@@ -839,9 +853,9 @@
     <header class="topbar">
       <div class="topbar-logo">Privacy Training</div>
       <div class="topbar-prog">
-        <div class="topbar-fill" id="pf" style="width: 7.14%"></div>
+        <div class="topbar-fill" id="pf" style="width: 5.88%"></div>
       </div>
-      <div class="topbar-n" id="sc">1 / 14</div>
+      <div class="topbar-n" id="sc">1 / 17</div>
     </header>
 
     <main class="main">
@@ -1325,7 +1339,9 @@
                       />
                     </svg>
                   </div>
-                  <div class="ib-ttl">Client/patient data (used in medical simulators)</div>
+                  <div class="ib-ttl">
+                    Client/patient data (used in medical simulators)
+                  </div>
                   <div class="ib-sub">
                     Confidentiality, NDAs, data agreements
                   </div>
@@ -1544,8 +1560,8 @@
                 <p>
                   <strong>Our goal today:</strong> Not to point fingers, but to
                   build a shared understanding so we can protect each other, our
-                  data, and our organisation. Three focus areas: device
-                  habits · AI tool use · sharing and copy-paste.
+                  data, and our organisation. Three focus areas: device habits ·
+                  AI tool use · sharing and copy-paste.
                 </p>
               </div>
             </div>
@@ -1732,8 +1748,8 @@
                   share it
                 </button>
                 <button class="q-opt" onclick="ansQ(this, 'q1', 'q1opts', 1)">
-                  I'd crop out the client label first, then send — that makes
-                  it safe
+                  I'd crop out the client label first, then send — that makes it
+                  safe
                 </button>
                 <button class="q-opt" onclick="ansQ(this, 'q1', 'q1opts', 2)">
                   I wouldn't send a photo of any work screen at all
@@ -1748,8 +1764,411 @@
           </div>
         </div>
 
-        <!-- S5: CASE STUDY SAMSUNG -->
+        <!-- S5: MAVERICK EXAMPLE 1 -->
         <div class="slide" id="s5">
+          <div class="card">
+            <div class="hdr hdr-teal hdr-special">
+              <svg
+                class="hdr-pat"
+                width="300"
+                height="200"
+                viewBox="0 0 300 200"
+              >
+                <circle
+                  cx="160"
+                  cy="100"
+                  r="70"
+                  stroke="white"
+                  stroke-width="1.2"
+                  fill="none"
+                />
+                <line
+                  x1="0"
+                  y1="90"
+                  x2="300"
+                  y2="90"
+                  stroke="white"
+                  stroke-width=".5"
+                />
+                <line
+                  x1="50"
+                  y1="0"
+                  x2="250"
+                  y2="200"
+                  stroke="white"
+                  stroke-width=".5"
+                />
+              </svg>
+              <svg class="hdr-ico" width="95" height="95" viewBox="0 0 95 95">
+                <rect
+                  x="14"
+                  y="18"
+                  width="56"
+                  height="44"
+                  rx="8"
+                  fill="white"
+                  opacity=".12"
+                />
+                <rect
+                  x="14"
+                  y="28"
+                  width="16"
+                  height="10"
+                  rx="3"
+                  fill="white"
+                  opacity=".4"
+                />
+                <rect
+                  x="36"
+                  y="28"
+                  width="26"
+                  height="10"
+                  rx="3"
+                  fill="white"
+                  opacity=".4"
+                />
+                <rect
+                  x="14"
+                  y="44"
+                  width="48"
+                  height="24"
+                  rx="6"
+                  fill="white"
+                  opacity=".15"
+                />
+                <path
+                  d="M20 50h24"
+                  stroke="white"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  opacity=".6"
+                />
+                <path
+                  d="M20 58h18"
+                  stroke="white"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  opacity=".6"
+                />
+                <circle
+                  cx="70"
+                  cy="40"
+                  r="14"
+                  fill="white"
+                  opacity=".18"
+                  stroke="white"
+                  stroke-width="1.2"
+                />
+                <path
+                  d="M66 37h8"
+                  stroke="white"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                />
+                <path
+                  d="M70 31v10"
+                  stroke="white"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  opacity=".7"
+                />
+              </svg>
+              <div class="hdr-c">
+                <div class="hdr-logo">
+                  <div class="hdr-logo-ico">
+                    <img
+                      src="https://raw.githubusercontent.com/MaverickSimulation/Pillars-of-Our-Values/main/maverick%20logo.png"
+                      alt="Maverick logo"
+                    />
+                  </div>
+                  <div>
+                    <div class="hdr-logo-name">Maverick</div>
+                    <div class="hdr-logo-text">Confidentiality Example</div>
+                  </div>
+                </div>
+                <div class="hdr-tag">Maverick Privacy Alert</div>
+                <div class="hdr-title">CAPTURE WITH CARE</div>
+                <div class="hdr-sub">
+                  Internal photos, videos, and call screen shares can leak more
+                  than you expect.
+                </div>
+              </div>
+            </div>
+            <div class="body">
+              <div class="badges">
+                <span class="badge b-red">Meeting snaps</span>
+                <span class="badge b-amber">Video call captures</span>
+                <span class="badge b-blue">Proprietary screens exposed</span>
+              </div>
+              <p class="sec-lead">
+                With the exciting work happening at Maverick, individuals may
+                sometimes click photos, record videos, or share glimpses during
+                video calls without realizing that proprietary technology or
+                confidential system details may unintentionally become visible.
+              </p>
+              <div class="tl">
+                <div class="tl-i">
+                  <div class="tl-d tl-d-r"></div>
+                  <div class="tl-t">
+                    As part of Maverick’s strict privacy and confidentiality
+                    policy, sharing any internal content, photos, videos,
+                    recordings, or screen visuals with non-employees — including
+                    friends, family members, or personal networks — is strictly
+                    prohibited.
+                  </div>
+                </div>
+                <div class="tl-i">
+                  <div class="tl-d tl-d-b"></div>
+                  <div class="tl-t">
+                    Any confirmed breach or investigation indicating
+                    unauthorized disclosure of confidential information may lead
+                    to immediate disciplinary action, including termination of
+                    employment.
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- S6: INTERACTIVE — THE QUICK SHARE (updated to THE HARMLESS POST?) -->
+        <div class="slide" id="s6">
+          <div class="card">
+            <div class="hdr hdr-teal">
+              <svg
+                class="hdr-pat"
+                width="300"
+                height="200"
+                viewBox="0 0 300 200"
+              >
+                <rect
+                  x="20"
+                  y="20"
+                  width="120"
+                  height="80"
+                  rx="8"
+                  stroke="white"
+                  stroke-width=".8"
+                  fill="none"
+                />
+                <circle
+                  cx="220"
+                  cy="60"
+                  r="40"
+                  stroke="white"
+                  stroke-width=".8"
+                  fill="none"
+                />
+              </svg>
+              <svg class="hdr-ico" width="95" height="95" viewBox="0 0 95 95">
+                <rect
+                  x="12"
+                  y="18"
+                  width="60"
+                  height="44"
+                  rx="8"
+                  fill="white"
+                  opacity=".12"
+                />
+                <circle cx="72" cy="42" r="12" fill="white" opacity=".18" />
+              </svg>
+              <div class="hdr-c">
+                <div class="hdr-tag">Scenario — Let's Think Together</div>
+                <div class="hdr-title">THE HARMLESS<br />POST?</div>
+                <div class="hdr-sub">A small update. A bigger signal.</div>
+              </div>
+            </div>
+            <div class="body">
+              <div class="sc-box">
+                <div class="sc-lbl">The Situation</div>
+                <div class="sc-txt">
+                  A team has just wrapped up a promising pitch with a potential
+                  client. The discussion went well, but the deal is still in an
+                  early stage as nothing has been confirmed, announced, or
+                  approved. Later that day, one team member thinks of posting a
+                  casual update on LinkedIn: “Exciting pitch today with ABC
+                  leading organization. Big things coming soon!” The post does
+                  not mention the client name, pricing, or any confidential
+                  document. However, the photo in the background shows part of
+                  the pitch deck, the location is tagged, and the product
+                  category is easy to guess.
+                </div>
+              </div>
+              <p
+                style="
+                  font-size: 14px;
+                  font-weight: 600;
+                  color: var(--text);
+                  margin-bottom: 0.5rem;
+                "
+              >
+                What's the right call?
+              </p>
+              <div class="q-opts" id="q4opts">
+                <button class="q-opt" onclick="ansQ(this, 'q4', 'q4opts', 0)">
+                  Post it — no confidential document or client name of the ABC
+                  organization is visible
+                </button>
+                <button class="q-opt" onclick="ansQ(this, 'q4', 'q4opts', 1)">
+                  Remove the location tag and post it anyway
+                </button>
+                <button class="q-opt" onclick="ansQ(this, 'q4', 'q4opts', 2)">
+                  Keep it private until the activity is officially approved for
+                  sharing
+                </button>
+                <button class="q-opt" onclick="ansQ(this, 'q4', 'q4opts', 3)">
+                  Share it only from a personal account because it is not an
+                  official company post
+                </button>
+              </div>
+              <div class="q-fb" id="q4fb"></div>
+              <div class="sc-box" style="margin-top: 0.75rem">
+                <div class="sc-lbl">Final takeaway</div>
+                <div class="sc-txt">
+                  Before a deal is public, even a harmless-looking post can
+                  become a signal to competitors.
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- S7: MAVERICK EXAMPLE 2 -->
+        <div class="slide" id="s7">
+          <div class="card">
+            <div class="hdr hdr-green hdr-special">
+              <svg
+                class="hdr-pat"
+                width="300"
+                height="200"
+                viewBox="0 0 300 200"
+              >
+                <circle
+                  cx="80"
+                  cy="80"
+                  r="52"
+                  stroke="white"
+                  stroke-width="1"
+                  fill="none"
+                />
+                <rect
+                  x="150"
+                  y="20"
+                  width="100"
+                  height="80"
+                  rx="12"
+                  stroke="white"
+                  stroke-width=".8"
+                  fill="none"
+                />
+                <line
+                  x1="0"
+                  y1="180"
+                  x2="300"
+                  y2="20"
+                  stroke="white"
+                  stroke-width=".5"
+                />
+              </svg>
+              <svg class="hdr-ico" width="95" height="95" viewBox="0 0 95 95">
+                <rect
+                  x="18"
+                  y="22"
+                  width="60"
+                  height="44"
+                  rx="10"
+                  fill="white"
+                  opacity=".14"
+                />
+                <circle cx="64" cy="40" r="8" fill="white" opacity=".6" />
+                <rect
+                  x="24"
+                  y="34"
+                  width="24"
+                  height="10"
+                  rx="4"
+                  fill="white"
+                  opacity=".6"
+                />
+                <rect
+                  x="24"
+                  y="48"
+                  width="34"
+                  height="14"
+                  rx="5"
+                  fill="white"
+                  opacity=".3"
+                />
+                <path
+                  d="M28 62h20"
+                  stroke="white"
+                  stroke-width="2"
+                  opacity=".7"
+                />
+              </svg>
+              <div class="hdr-c">
+                <div class="hdr-logo">
+                  <div class="hdr-logo-ico">
+                    <img
+                      src="https://raw.githubusercontent.com/MaverickSimulation/Pillars-of-Our-Values/main/maverick%20logo.png"
+                      alt="Maverick logo"
+                    />
+                  </div>
+                  <div>
+                    <div class="hdr-logo-name">Maverick</div>
+                    <div class="hdr-logo-text">Social Media Example</div>
+                  </div>
+                </div>
+                <div class="hdr-tag">Maverick Social Media</div>
+                <div class="hdr-title">PRESALES SHOULD STAY PRIVATE</div>
+                <div class="hdr-sub">
+                  Personal social posts about presales or demo activity can hurt
+                  Maverick’s prospects.
+                </div>
+              </div>
+            </div>
+            <div class="body">
+              <div class="badges">
+                <span class="badge b-red">Personal social media</span>
+                <span class="badge b-amber">Premises activity shared</span>
+                <span class="badge b-blue">Prospect orders at risk</span>
+              </div>
+              <div class="tl">
+                <div class="tl-i">
+                  <div class="tl-d tl-d-r"></div>
+                  <div class="tl-t">
+                    Uploading pictures of presales and demo activities being
+                    done at our or the customer's premise to personal social
+                    media discloses our activities to competitors and harms our
+                    prospects.
+                  </div>
+                </div>
+                <div class="tl-i">
+                  <div class="tl-d tl-d-r"></div>
+                  <div class="tl-t">
+                    <div class="tl-d tl-d-b"></div>
+                    If any team member wants to share anything, the right time
+                    is after post-installation. When posting, tag Maverick's
+                    official page or send the collaboration request through the
+                    proper channel. If you are unsure, ask your manager or the
+                    marketing team for guidance before posting.
+                  </div>
+                </div>
+                <div class="tl-i">
+                  <div class="tl-d tl-d-b"></div>
+                  <div class="tl-t">
+                    Sharing presales content personally is not permitted. We
+                    protect our pipeline by keeping early-stage work
+                    confidential until it is authorised for public visibility.
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- S7: CASE STUDY SAMSUNG -->
+        <div class="slide" id="s8">
           <div class="card">
             <div class="hdr hdr-case">
               <svg
@@ -1942,8 +2361,8 @@
           </div>
         </div>
 
-        <!-- S6: CASE STUDY TESLA -->
-        <div class="slide" id="s6">
+        <!-- S8: CASE STUDY TESLA -->
+        <div class="slide" id="s9">
           <div class="card">
             <div class="hdr hdr-case">
               <svg
@@ -2129,8 +2548,8 @@
           </div>
         </div>
 
-        <!-- S7: CASE STUDY UBER -->
-        <div class="slide" id="s7">
+        <!-- S9: CASE STUDY UBER -->
+        <div class="slide" id="s10">
           <div class="card">
             <div class="hdr hdr-case">
               <svg
@@ -2315,8 +2734,8 @@
           </div>
         </div>
 
-        <!-- S8: AI SCENARIO -->
-        <div class="slide" id="s8">
+        <!-- S10: AI SCENARIO -->
+        <div class="slide" id="s11">
           <div class="card">
             <div class="hdr hdr-amber">
               <svg
@@ -2443,9 +2862,10 @@
                 <div class="sc-lbl">The Situation</div>
                 <div class="sc-txt">
                   You're drafting a product update for a client. The document
-                  includes the client's hospital/organisation name, their patient count,
-                  and key clinical outcome metrics. You want to use an AI
-                  writing tool to sharpen the language. What do you do?
+                  includes the client's hospital/organisation name, their
+                  patient count, and key clinical outcome metrics. You want to
+                  use an AI writing tool to sharpen the language. What do you
+                  do?
                 </div>
               </div>
               <p
@@ -2480,8 +2900,8 @@
           </div>
         </div>
 
-        <!-- S9: THREE COMMITMENTS -->
-        <div class="slide" id="s9">
+        <!-- S11: THREE COMMITMENTS -->
+        <div class="slide" id="s12">
           <div class="card">
             <div class="hdr hdr-blue">
               <svg
@@ -2847,7 +3267,7 @@
         </div>
 
         <!-- S10: AI SETTINGS GUIDE -->
-        <div class="slide" id="s10">
+        <div class="slide" id="s13">
           <div class="card">
             <div class="hdr hdr-blue">
               <svg
@@ -3001,7 +3421,7 @@
         </div>
 
         <!-- S11: BEFORE / AFTER -->
-        <div class="slide" id="s11">
+        <div class="slide" id="s14">
           <div class="card">
             <div class="hdr hdr-green">
               <svg
@@ -3123,7 +3543,8 @@
                       stroke-width="1.5"
                       stroke-linecap="round"
                     /></svg
-                  >Replace specific client data and clinical metrics in case of medical simulator
+                  >Replace specific client data and clinical metrics in case of
+                  medical simulator
                 </li>
                 <li>
                   <svg
@@ -3181,7 +3602,7 @@
         </div>
 
         <!-- S12: GREY AREA -->
-        <div class="slide" id="s12">
+        <div class="slide" id="s15">
           <div class="card">
             <div class="hdr hdr-amber">
               <svg
@@ -3264,7 +3685,7 @@
         </div>
 
         <!-- S13: CORRIDOR TEST -->
-        <div class="slide" id="s13">
+        <div class="slide" id="s16">
           <div class="card">
             <div class="hdr hdr-teal">
               <svg
@@ -3434,8 +3855,8 @@
                 <p>
                   Organisations that handle privacy well are the ones where
                   people feel <strong>safe raising concerns early</strong> — not
-                  scared of being blamed. We're building that culture together,
-                  starting today.
+                  scared of being blamed. We're part of that culture here at
+                  Maverick.
                 </p>
               </div>
             </div>
@@ -3443,7 +3864,7 @@
         </div>
 
         <!-- S14: PLEDGE -->
-        <div class="slide" id="s14">
+        <div class="slide" id="s17">
           <div class="card">
             <div class="hdr hdr-green">
               <svg
@@ -3506,8 +3927,8 @@
                 <div class="hdr-tag">Wrap Up</div>
                 <div class="hdr-title">OUR SHARED<br />COMMITMENT</div>
                 <div class="hdr-sub">
-                  Privacy is the foundation of trust — with data,
-                  clients, and each other
+                  Privacy is the foundation of trust — with data, clients, and
+                  each other
                 </div>
               </div>
             </div>
@@ -3540,8 +3961,8 @@
                       />
                     </svg>
                   </div>
-                  I will sanitise client data and company data before using any AI
-                  tool, every single time
+                  I will sanitise client data and company data before using any
+                  AI tool, every single time
                 </li>
                 <li class="pl-i">
                   <div class="pl-chk">
@@ -3655,7 +4076,7 @@
     </nav>
 
     <script>
-      const T = 14;
+      const T = 17;
       let cur = 1;
       function buildDots() {
         const c = document.getElementById("dots");
@@ -3725,6 +4146,15 @@
             "<strong>Correct.</strong> Internal data is confidential even when the request sounds completely reasonable. Protecting it isn't about being unhelpful — it's about being trustworthy and protecting your organisation.",
             "<strong>Exactly right.</strong> That's the key distinction: public information (published studies, press releases, regulatory filings) is fine to reference. What was discussed in an internal meeting stays internal. That instinct is exactly what we're after.",
             "<strong>The ideal response.</strong> Genuinely helpful AND protective of confidential data. A doctor or specialist can give proper, personalised guidance — which is actually much better for the person asking.",
+          ],
+        },
+        q4: {
+          c: [2],
+          m: [
+            "<strong>Not safe.</strong> Even without direct names, the post may reveal opportunity timing, product direction, and active market movement.",
+            "<strong>Still risky.</strong> Competitors may infer the client, sector, or deal stage from small details like setup, timing, captions, or visible equipment.",
+            "<strong>Correct.</strong> Early-stage demos and presales discussions should stay private unless authorised through the right channel.",
+            "<strong>Not recommended.</strong> Personal posts can still be seen, shared, screenshotted, and interpreted as signals about business activity.",
           ],
         },
       };
