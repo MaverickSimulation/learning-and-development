@@ -154,6 +154,21 @@
         opacity: 0.12;
         pointer-events: none;
       }
+      .hdr-special {
+        box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.16);
+      }
+      .hdr-special::before {
+        content: "";
+        position: absolute;
+        inset: 0;
+        background: radial-gradient(
+          circle at 22% 24%,
+          rgba(255, 255, 255, 0.2),
+          transparent 40%
+        );
+        opacity: 0.7;
+        pointer-events: none;
+      }
       .hdr-ico {
         position: absolute;
         right: 2.5rem;
@@ -845,43 +860,3184 @@
 
     <main class="main">
       <div class="wrap">
-        <!-- Slide content with reordered sections -->
+        <!-- S1: TITLE -->
         <div class="slide active" id="s1">
           <div class="card">
             <div class="hdr hdr-blue">
+              <svg
+                class="hdr-pat"
+                width="340"
+                height="200"
+                viewBox="0 0 340 200"
+              >
+                <circle
+                  cx="240"
+                  cy="60"
+                  r="90"
+                  stroke="white"
+                  stroke-width="1.5"
+                  fill="none"
+                />
+                <circle
+                  cx="240"
+                  cy="60"
+                  r="130"
+                  stroke="white"
+                  stroke-width=".8"
+                  fill="none"
+                />
+                <circle
+                  cx="240"
+                  cy="60"
+                  r="170"
+                  stroke="white"
+                  stroke-width=".4"
+                  fill="none"
+                />
+                <circle
+                  cx="60"
+                  cy="170"
+                  r="40"
+                  stroke="white"
+                  stroke-width="1"
+                  fill="none"
+                />
+                <circle
+                  cx="300"
+                  cy="180"
+                  r="22"
+                  stroke="white"
+                  stroke-width=".8"
+                  fill="none"
+                />
+              </svg>
+              <svg
+                class="hdr-ico"
+                width="110"
+                height="110"
+                viewBox="0 0 110 110"
+              >
+                <path
+                  d="M55 8L12 24V56C12 80 30 100 55 106C80 100 98 80 98 56V24L55 8Z"
+                  fill="white"
+                />
+                <path
+                  d="M40 55L51 66L72 42"
+                  stroke="#1565C0"
+                  stroke-width="5"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
               <div class="hdr-c">
+                <div class="hdr-logo">
+                  <div class="hdr-logo-ico">
+                    <img
+                      src="https://raw.githubusercontent.com/MaverickSimulation/Pillars-of-Our-Values/main/maverick%20logo.png"
+                      alt="Maverick logo"
+                    />
+                  </div>
+                  <div>
+                    <div class="hdr-logo-name">Maverick</div>
+                    <div class="hdr-logo-text">Simulation Solutions</div>
+                  </div>
+                </div>
+                <div class="hdr-tag">
+                  Maverick Firm-Wide Compliance Training
+                </div>
                 <div class="hdr-title">OUR CULTURE<br />OF PRIVACY</div>
                 <div class="hdr-sub">
                   How each of us protects what matters most
                 </div>
               </div>
             </div>
+            <div class="body">
+              <div class="hero-svg">
+                <svg width="540" height="120" viewBox="0 0 540 120">
+                  <rect
+                    x="10"
+                    y="28"
+                    width="150"
+                    height="84"
+                    rx="10"
+                    fill="#E3F2FD"
+                  />
+                  <rect
+                    x="195"
+                    y="10"
+                    width="150"
+                    height="100"
+                    rx="10"
+                    fill="#BBDEFB"
+                  />
+                  <rect
+                    x="380"
+                    y="36"
+                    width="150"
+                    height="76"
+                    rx="10"
+                    fill="#E3F2FD"
+                  />
+                  <!-- Pillar 1 -->
+                  <circle cx="85" cy="66" r="20" fill="#1565C0" opacity=".12" />
+                  <svg x="67" y="48" width="36" height="36" viewBox="0 0 36 36">
+                    <circle
+                      cx="18"
+                      cy="13"
+                      r="6"
+                      stroke="#1565C0"
+                      stroke-width="1.5"
+                      fill="none"
+                    />
+                    <path
+                      d="M6 31c0-6 5-10 12-10s12 4 12 10"
+                      stroke="#1565C0"
+                      stroke-width="1.5"
+                      fill="none"
+                    />
+                  </svg>
+                  <text
+                    x="85"
+                    y="100"
+                    text-anchor="middle"
+                    font-family="DM Sans,sans-serif"
+                    font-size="11"
+                    fill="#1565C0"
+                    font-weight="600"
+                  >
+                    All Teams
+                  </text>
+                  <!-- Pillar 2 -->
+                  <circle
+                    cx="270"
+                    cy="55"
+                    r="22"
+                    fill="#1565C0"
+                    opacity=".15"
+                  />
+                  <svg
+                    x="252"
+                    y="37"
+                    width="36"
+                    height="36"
+                    viewBox="0 0 36 36"
+                  >
+                    <circle
+                      cx="18"
+                      cy="18"
+                      r="13"
+                      stroke="#1565C0"
+                      stroke-width="1.5"
+                      fill="none"
+                    />
+                    <path
+                      d="M18 10v8l5 5"
+                      stroke="#1565C0"
+                      stroke-width="1.5"
+                      stroke-linecap="round"
+                    />
+                  </svg>
+                  <text
+                    x="270"
+                    y="100"
+                    text-anchor="middle"
+                    font-family="DM Sans,sans-serif"
+                    font-size="11"
+                    fill="#1565C0"
+                    font-weight="600"
+                  >
+                    45 Minutes
+                  </text>
+                  <!-- Pillar 3 -->
+                  <circle
+                    cx="455"
+                    cy="72"
+                    r="20"
+                    fill="#1565C0"
+                    opacity=".12"
+                  />
+                  <svg
+                    x="437"
+                    y="54"
+                    width="36"
+                    height="36"
+                    viewBox="0 0 36 36"
+                  >
+                    <path
+                      d="M6 10h24M6 18h16M6 26h20"
+                      stroke="#1565C0"
+                      stroke-width="1.5"
+                      stroke-linecap="round"
+                    />
+                    <circle
+                      cx="28"
+                      cy="26"
+                      r="5"
+                      fill="#E3F2FD"
+                      stroke="#1565C0"
+                      stroke-width="1.5"
+                    />
+                    <path
+                      d="M26 26l1.5 1.5 2.5-2.5"
+                      stroke="#1565C0"
+                      stroke-width="1"
+                      stroke-linecap="round"
+                    />
+                  </svg>
+                  <text
+                    x="455"
+                    y="102"
+                    text-anchor="middle"
+                    font-family="DM Sans,sans-serif"
+                    font-size="11"
+                    fill="#1565C0"
+                    font-weight="600"
+                  >
+                    Interactive
+                  </text>
+                </svg>
+              </div>
+              <div class="info-b">
+                <svg
+                  width="20"
+                  height="20"
+                  viewBox="0 0 20 20"
+                  fill="none"
+                  style="flex-shrink: 0; margin-top: 1px"
+                >
+                  <circle
+                    cx="10"
+                    cy="10"
+                    r="9"
+                    stroke="#1565C0"
+                    stroke-width="1.5"
+                  />
+                  <path
+                    d="M10 9v5M10 7v.5"
+                    stroke="#1565C0"
+                    stroke-width="1.5"
+                    stroke-linecap="round"
+                  />
+                </svg>
+                <p>
+                  Use <strong>arrow buttons</strong> below or your
+                  <strong>keyboard ← →</strong> to navigate. This session covers
+                  real case studies from companies, interactive scenarios, and
+                  practical guidance we all can apply from today.
+                </p>
+              </div>
+              <p
+                style="
+                  font-size: 20px;
+                  color: var(--text-q);
+                  margin-top: 0.5rem;
+                "
+              >
+                Three focus areas covered today:
+                <strong>Device & screen habits</strong> &nbsp;·&nbsp;
+                <strong>AI tools & data</strong> &nbsp;·&nbsp;
+                <strong>Sharing & copy-paste risks</strong>
+              </p>
+            </div>
           </div>
         </div>
 
-        <!-- Section with both content items in correct order -->
+        <!-- S2: ICE-BREAKER -->
         <div class="slide" id="s2">
           <div class="card">
+            <div class="hdr hdr-teal">
+              <svg
+                class="hdr-pat"
+                width="300"
+                height="200"
+                viewBox="0 0 300 200"
+              >
+                <rect
+                  x="160"
+                  y="15"
+                  width="80"
+                  height="80"
+                  rx="10"
+                  stroke="white"
+                  stroke-width="1.5"
+                  fill="none"
+                  transform="rotate(20 200 55)"
+                />
+                <rect
+                  x="190"
+                  y="90"
+                  width="60"
+                  height="60"
+                  rx="8"
+                  stroke="white"
+                  stroke-width=".8"
+                  fill="none"
+                  transform="rotate(-12 220 120)"
+                />
+                <circle
+                  cx="60"
+                  cy="160"
+                  r="35"
+                  stroke="white"
+                  stroke-width="1"
+                  fill="none"
+                />
+                <circle
+                  cx="40"
+                  cy="40"
+                  r="15"
+                  stroke="white"
+                  stroke-width=".8"
+                  fill="none"
+                />
+              </svg>
+              <svg
+                class="hdr-ico"
+                width="100"
+                height="100"
+                viewBox="0 0 100 100"
+              >
+                <circle
+                  cx="50"
+                  cy="42"
+                  r="26"
+                  fill="white"
+                  opacity=".15"
+                  stroke="white"
+                  stroke-width="1.5"
+                />
+                <text
+                  x="50"
+                  y="52"
+                  text-anchor="middle"
+                  font-size="28"
+                  font-weight="700"
+                  fill="white"
+                  font-family="Georgia,serif"
+                >
+                  ?
+                </text>
+                <path
+                  d="M32 76 Q50 88 68 76"
+                  stroke="white"
+                  stroke-width="2.5"
+                  stroke-linecap="round"
+                  fill="none"
+                />
+              </svg>
+              <div class="hdr-c">
+                <div class="hdr-tag">Ice-Breaker · Slide 1 of 2</div>
+                <div class="hdr-title">QUICK<br />CHECK-IN</div>
+                <div class="hdr-sub">
+                  No wrong answers here — just getting thinking started
+                </div>
+              </div>
+            </div>
             <div class="body">
-              <div class="sec-title">Sharing Compliance Guidelines</div>
-              
-              <!-- First: Sharing presales content -->
-              <div class="warn-b">
+              <h2 class="sec-title">
+                When you hear "data privacy at work" — what's your first
+                thought?
+              </h2>
+              <p class="sec-lead">
+                Pick the one that genuinely comes to mind first.
+              </p>
+              <div class="ib-grid" id="ib1">
+                <div class="ib-card" onclick="pickIb(this, 'ib1')">
+                  <div class="ib-ico">
+                    <svg width="30" height="30" viewBox="0 0 30 30" fill="none">
+                      <rect
+                        x="3"
+                        y="5"
+                        width="24"
+                        height="20"
+                        rx="4"
+                        stroke="#1565C0"
+                        stroke-width="1.5"
+                        fill="none"
+                      />
+                      <path
+                        d="M8 11h14M8 15h9"
+                        stroke="#1565C0"
+                        stroke-width="1.5"
+                        stroke-linecap="round"
+                      />
+                      <rect
+                        x="16"
+                        y="12"
+                        width="8"
+                        height="8"
+                        rx="2"
+                        fill="#E3F2FD"
+                        stroke="#1565C0"
+                        stroke-width="1"
+                      />
+                      <path
+                        d="M18 17l2-2 2 2"
+                        stroke="#1565C0"
+                        stroke-width="1"
+                        stroke-linecap="round"
+                      />
+                    </svg>
+                  </div>
+                  <div class="ib-ttl">IT sets the rules</div>
+                  <div class="ib-sub">
+                    I follow what they configure — it's their domain
+                  </div>
+                </div>
+                <div class="ib-card" onclick="pickIb(this, 'ib1')">
+                  <div class="ib-ico">
+                    <svg width="30" height="30" viewBox="0 0 30 30" fill="none">
+                      <rect
+                        x="10"
+                        y="3"
+                        width="10"
+                        height="14"
+                        rx="3"
+                        stroke="#1565C0"
+                        stroke-width="1.5"
+                        fill="none"
+                      />
+                      <path
+                        d="M7 17c0 4.5 4 8 8 8s8-3.5 8-8"
+                        stroke="#1565C0"
+                        stroke-width="1.5"
+                        fill="none"
+                      />
+                      <path
+                        d="M15 25v3"
+                        stroke="#1565C0"
+                        stroke-width="1.5"
+                        stroke-linecap="round"
+                      />
+                      <circle
+                        cx="15"
+                        cy="10"
+                        r="2"
+                        fill="#1565C0"
+                        opacity=".3"
+                      />
+                    </svg>
+                  </div>
+                  <div class="ib-ttl">Passwords & access</div>
+                  <div class="ib-sub">Two-factor auth, strong credentials</div>
+                </div>
+                <div class="ib-card" onclick="pickIb(this, 'ib1')">
+                  <div class="ib-ico">
+                    <svg width="30" height="30" viewBox="0 0 30 30" fill="none">
+                      <path
+                        d="M15 3L4 8v9c0 7 4.5 12 11 13 6.5-1 11-6 11-13V8L15 3Z"
+                        stroke="#1565C0"
+                        stroke-width="1.5"
+                        fill="none"
+                      />
+                      <path
+                        d="M10 15l3 3 7-6"
+                        stroke="#1565C0"
+                        stroke-width="1.5"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      />
+                    </svg>
+                  </div>
+                  <div class="ib-ttl">
+                    Client/patient data (used in medical simulators)
+                  </div>
+                  <div class="ib-sub">
+                    Confidentiality, NDAs, data agreements
+                  </div>
+                </div>
+                <div class="ib-card" onclick="pickIb(this, 'ib1')">
+                  <div class="ib-ico">
+                    <svg width="30" height="30" viewBox="0 0 30 30" fill="none">
+                      <circle
+                        cx="15"
+                        cy="15"
+                        r="11"
+                        stroke="#1565C0"
+                        stroke-width="1.5"
+                        fill="none"
+                      />
+                      <path
+                        d="M15 9v6l4 4"
+                        stroke="#1565C0"
+                        stroke-width="1.5"
+                        stroke-linecap="round"
+                      />
+                      <circle cx="15" cy="15" r="2" fill="#1565C0" />
+                    </svg>
+                  </div>
+                  <div class="ib-ttl">My daily choices</div>
+                  <div class="ib-sub">
+                    How I handle information every single day
+                  </div>
+                </div>
+              </div>
+              <div class="les-b">
+                <svg
+                  width="18"
+                  height="18"
+                  viewBox="0 0 18 18"
+                  fill="none"
+                  style="flex-shrink: 0; margin-top: 2px"
+                >
+                  <circle
+                    cx="9"
+                    cy="9"
+                    r="8"
+                    stroke="#2E7D32"
+                    stroke-width="1.5"
+                  />
+                  <path
+                    d="M5.5 9l2.5 2.5 5-5"
+                    stroke="#2E7D32"
+                    stroke-width="1.5"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+                <div>
+                  <div class="les-lbl">The insight</div>
+                  <p>
+                    Privacy isn't one team's job — it lives in every email you
+                    send, every screenshot you take, every AI prompt you type.
+                    Today is about making that instinct feel natural, not like a
+                    compliance burden.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- S3: WHY TODAY -->
+        <div class="slide" id="s3">
+          <div class="card">
+            <div class="hdr hdr-blue">
+              <svg
+                class="hdr-pat"
+                width="320"
+                height="200"
+                viewBox="0 0 320 200"
+              >
+                <path
+                  d="M100 0L220 110L100 200"
+                  stroke="white"
+                  stroke-width="1"
+                  fill="none"
+                />
+                <path
+                  d="M140 0L260 110L140 200"
+                  stroke="white"
+                  stroke-width=".5"
+                  fill="none"
+                />
+                <path
+                  d="M60 0L180 110L60 200"
+                  stroke="white"
+                  stroke-width=".5"
+                  fill="none"
+                />
+                <circle
+                  cx="260"
+                  cy="35"
+                  r="35"
+                  stroke="white"
+                  stroke-width="1"
+                  fill="none"
+                />
+              </svg>
+              <div class="hdr-c">
+                <div class="hdr-tag">Setting the Scene</div>
+                <div class="hdr-title">WHY THIS<br />SESSION, WHY NOW</div>
+              </div>
+            </div>
+            <div class="body">
+              <div class="stats-row">
+                <div class="stat-card">
+                  <div
+                    style="
+                      display: flex;
+                      justify-content: center;
+                      margin-bottom: 8px;
+                    "
+                  >
+                    <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+                      <circle cx="16" cy="16" r="13" fill="#BBDEFB" />
+                      <path
+                        d="M10 16l4 4 8-8"
+                        stroke="#1565C0"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      />
+                    </svg>
+                  </div>
+                  <div class="stat-n">83%</div>
+                  <div class="stat-l">
+                    of data breaches involve a human element — not hacking alone
+                  </div>
+                  <div class="stat-s">Verizon DBIR 2024</div>
+                </div>
+                <div class="stat-card">
+                  <div
+                    style="
+                      display: flex;
+                      justify-content: center;
+                      margin-bottom: 8px;
+                    "
+                  >
+                    <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+                      <circle cx="16" cy="16" r="13" fill="#BBDEFB" />
+                      <rect
+                        x="10"
+                        y="8"
+                        width="12"
+                        height="18"
+                        rx="2"
+                        stroke="#1565C0"
+                        stroke-width="1.5"
+                        fill="none"
+                      />
+                      <circle cx="16" cy="22" r="1.5" fill="#1565C0" />
+                    </svg>
+                  </div>
+                  <div class="stat-n">74%</div>
+                  <div class="stat-l">
+                    of employees regularly use personal devices to access work
+                    data
+                  </div>
+                  <div class="stat-s">Enterprise mobility survey</div>
+                </div>
+                <div class="stat-card">
+                  <div
+                    style="
+                      display: flex;
+                      justify-content: center;
+                      margin-bottom: 8px;
+                    "
+                  >
+                    <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+                      <circle cx="16" cy="16" r="13" fill="#BBDEFB" />
+                      <path
+                        d="M10 22V18l4-8 4 8v4"
+                        stroke="#1565C0"
+                        stroke-width="1.5"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      />
+                    </svg>
+                  </div>
+                  <div class="stat-n">$4.9M</div>
+                  <div class="stat-l">
+                    average cost of a data breach — before regulatory fines are
+                    added
+                  </div>
+                  <div class="stat-s">IBM Cost of Breach 2024</div>
+                </div>
+              </div>
+              <div class="div"></div>
+              <p class="sec-lead">
+                These numbers aren't here to alarm anyone. They're here to
+                remind us that most privacy failures happen through everyday
+                habits, not malicious attacks. The good news: habits are the one
+                thing each of us can change.
+              </p>
+              <div class="info-b">
+                <svg
+                  width="18"
+                  height="18"
+                  viewBox="0 0 18 18"
+                  fill="none"
+                  style="flex-shrink: 0"
+                >
+                  <path
+                    d="M9 2L2 7v5c0 4 3.5 7.5 7 8 3.5-.5 7-4 7-8V7L9 2Z"
+                    stroke="#1565C0"
+                    stroke-width="1.5"
+                    fill="none"
+                  />
+                </svg>
                 <p>
-                  <strong>Sharing presales content personally is not permitted.</strong> We
-                  protect our pipeline by keeping early-stage work
-                  confidential until it is authorised for public visibility.
+                  <strong>Our goal today:</strong> Not to point fingers, but to
+                  build a shared understanding so we can protect each other, our
+                  data, and our organisation. Three focus areas: device habits ·
+                  AI tool use · sharing and copy-paste.
                 </p>
               </div>
+            </div>
+          </div>
+        </div>
 
-              <!-- Second: If any team member wants -->
+        <!-- S4: SCENARIO - PHONE PHOTO -->
+        <div class="slide" id="s4">
+          <div class="card">
+            <div class="hdr hdr-amber">
+              <svg
+                class="hdr-pat"
+                width="300"
+                height="200"
+                viewBox="0 0 300 200"
+              >
+                <circle
+                  cx="230"
+                  cy="80"
+                  r="65"
+                  stroke="white"
+                  stroke-width="1.5"
+                  fill="none"
+                />
+                <circle
+                  cx="230"
+                  cy="80"
+                  r="95"
+                  stroke="white"
+                  stroke-width=".5"
+                  fill="none"
+                />
+                <line
+                  x1="130"
+                  y1="0"
+                  x2="280"
+                  y2="200"
+                  stroke="white"
+                  stroke-width=".5"
+                />
+              </svg>
+              <svg
+                class="hdr-ico"
+                width="120"
+                height="100"
+                viewBox="0 0 120 100"
+              >
+                <!-- Screen -->
+                <rect
+                  x="5"
+                  y="8"
+                  width="74"
+                  height="56"
+                  rx="5"
+                  fill="white"
+                  opacity=".18"
+                />
+                <rect
+                  x="10"
+                  y="13"
+                  width="64"
+                  height="44"
+                  rx="3"
+                  fill="white"
+                  opacity=".25"
+                />
+                <line
+                  x1="14"
+                  y1="22"
+                  x2="70"
+                  y2="22"
+                  stroke="white"
+                  opacity=".4"
+                  stroke-width="2"
+                />
+                <line
+                  x1="14"
+                  y1="30"
+                  x2="55"
+                  y2="30"
+                  stroke="white"
+                  opacity=".3"
+                  stroke-width="2"
+                />
+                <line
+                  x1="14"
+                  y1="38"
+                  x2="62"
+                  y2="38"
+                  stroke="white"
+                  opacity=".3"
+                  stroke-width="2"
+                />
+                <rect
+                  x="30"
+                  y="66"
+                  width="20"
+                  height="5"
+                  fill="white"
+                  opacity=".18"
+                />
+                <!-- Phone -->
+                <rect
+                  x="74"
+                  y="28"
+                  width="34"
+                  height="58"
+                  rx="5"
+                  fill="white"
+                  opacity=".88"
+                />
+                <rect
+                  x="79"
+                  y="35"
+                  width="24"
+                  height="36"
+                  rx="3"
+                  fill="#BF360C"
+                  opacity=".55"
+                />
+                <circle cx="91" cy="74" r="4.5" fill="white" opacity=".5" />
+                <circle
+                  cx="88"
+                  cy="54"
+                  r="7"
+                  stroke="white"
+                  stroke-width="1.5"
+                  fill="none"
+                  opacity=".7"
+                />
+                <circle cx="88" cy="54" r="3" fill="white" opacity=".6" />
+                <!-- Big X -->
+                <line
+                  x1="5"
+                  y1="8"
+                  x2="108"
+                  y2="90"
+                  stroke="white"
+                  stroke-width="3.5"
+                  stroke-linecap="round"
+                />
+                <line
+                  x1="108"
+                  y1="8"
+                  x2="5"
+                  y2="90"
+                  stroke="white"
+                  stroke-width="3.5"
+                  stroke-linecap="round"
+                />
+              </svg>
+              <div class="hdr-c">
+                <div class="hdr-tag">Scenario — Let's Think Together</div>
+                <div class="hdr-title">THE QUICK<br />PHOTO</div>
+                <div class="hdr-sub">
+                  A situation that happens more than we realise
+                </div>
+              </div>
+            </div>
+            <div class="body">
+              <div class="sc-box">
+                <div class="sc-lbl">The Situation</div>
+                <div class="sc-txt">
+                  It's 6pm. You've just wrapped a productive day. Your partner
+                  asks how work went, and you want to share an interesting chart
+                  on your screen. You pick up your phone, take a photo, and send
+                  it via WhatsApp. The client cohort label and your company's
+                  product name are visible in the corner.
+                </div>
+              </div>
+              <p
+                style="
+                  font-size: 14px;
+                  font-weight: 600;
+                  color: var(--text);
+                  margin-bottom: 0.5rem;
+                "
+              >
+                What's the right call?
+              </p>
+              <div class="q-opts" id="q1opts">
+                <button class="q-opt" onclick="ansQ(this, 'q1', 'q1opts', 0)">
+                  It's fine — my partner is trustworthy and definitely won't
+                  share it
+                </button>
+                <button class="q-opt" onclick="ansQ(this, 'q1', 'q1opts', 1)">
+                  I'd crop out the client label first, then send — that makes it
+                  safe
+                </button>
+                <button class="q-opt" onclick="ansQ(this, 'q1', 'q1opts', 2)">
+                  I wouldn't send a photo of any work screen at all
+                </button>
+                <button class="q-opt" onclick="ansQ(this, 'q1', 'q1opts', 3)">
+                  I'd describe what was interesting verbally — no screen capture
+                  involved
+                </button>
+              </div>
+              <div class="q-fb" id="q1fb"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- S5: MAVERICK EXAMPLE 1 -->
+        <div class="slide" id="s5">
+          <div class="card">
+            <div class="hdr hdr-teal hdr-special">
+              <svg
+                class="hdr-pat"
+                width="300"
+                height="200"
+                viewBox="0 0 300 200"
+              >
+                <circle
+                  cx="160"
+                  cy="100"
+                  r="70"
+                  stroke="white"
+                  stroke-width="1.2"
+                  fill="none"
+                />
+                <line
+                  x1="0"
+                  y1="90"
+                  x2="300"
+                  y2="90"
+                  stroke="white"
+                  stroke-width=".5"
+                />
+                <line
+                  x1="50"
+                  y1="0"
+                  x2="250"
+                  y2="200"
+                  stroke="white"
+                  stroke-width=".5"
+                />
+              </svg>
+              <svg class="hdr-ico" width="95" height="95" viewBox="0 0 95 95">
+                <rect
+                  x="14"
+                  y="18"
+                  width="56"
+                  height="44"
+                  rx="8"
+                  fill="white"
+                  opacity=".12"
+                />
+                <rect
+                  x="14"
+                  y="28"
+                  width="16"
+                  height="10"
+                  rx="3"
+                  fill="white"
+                  opacity=".4"
+                />
+                <rect
+                  x="36"
+                  y="28"
+                  width="26"
+                  height="10"
+                  rx="3"
+                  fill="white"
+                  opacity=".4"
+                />
+                <rect
+                  x="14"
+                  y="44"
+                  width="48"
+                  height="24"
+                  rx="6"
+                  fill="white"
+                  opacity=".15"
+                />
+                <path
+                  d="M20 50h24"
+                  stroke="white"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  opacity=".6"
+                />
+                <path
+                  d="M20 58h18"
+                  stroke="white"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  opacity=".6"
+                />
+                <circle
+                  cx="70"
+                  cy="40"
+                  r="14"
+                  fill="white"
+                  opacity=".18"
+                  stroke="white"
+                  stroke-width="1.2"
+                />
+                <path
+                  d="M66 37h8"
+                  stroke="white"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                />
+                <path
+                  d="M70 31v10"
+                  stroke="white"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  opacity=".7"
+                />
+              </svg>
+              <div class="hdr-c">
+                <div class="hdr-logo">
+                  <div class="hdr-logo-ico">
+                    <img
+                      src="https://raw.githubusercontent.com/MaverickSimulation/Pillars-of-Our-Values/main/maverick%20logo.png"
+                      alt="Maverick logo"
+                    />
+                  </div>
+                  <div>
+                    <div class="hdr-logo-name">Maverick</div>
+                    <div class="hdr-logo-text">Confidentiality Example</div>
+                  </div>
+                </div>
+                <div class="hdr-tag">Maverick Privacy Alert</div>
+                <div class="hdr-title">CAPTURE WITH CARE</div>
+                <div class="hdr-sub">
+                  Internal photos, videos, and call screen shares can leak more
+                  than you expect.
+                </div>
+              </div>
+            </div>
+            <div class="body">
+              <div class="badges">
+                <span class="badge b-red">Meeting snaps</span>
+                <span class="badge b-amber">Video call captures</span>
+                <span class="badge b-blue">Proprietary screens exposed</span>
+              </div>
+              <p class="sec-lead">
+                With the exciting work happening at Maverick, individuals may
+                sometimes click photos, record videos, or share glimpses during
+                video calls without realizing that proprietary technology or
+                confidential system details may unintentionally become visible.
+              </p>
+              <div class="tl">
+                <div class="tl-i">
+                  <div class="tl-d tl-d-r"></div>
+                  <div class="tl-t">
+                    As part of Maverick’s strict privacy and confidentiality
+                    policy, sharing any internal content, photos, videos,
+                    recordings, or screen visuals with non-employees — including
+                    friends, family members, or personal networks — is strictly
+                    prohibited.
+                  </div>
+                </div>
+                <div class="tl-i">
+                  <div class="tl-d tl-d-b"></div>
+                  <div class="tl-t">
+                    Any confirmed breach or investigation indicating
+                    unauthorized disclosure of confidential information may lead
+                    to immediate disciplinary action, including termination of
+                    employment.
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- S6: INTERACTIVE — THE QUICK SHARE (updated to THE HARMLESS POST?) -->
+        <div class="slide" id="s6">
+          <div class="card">
+            <div class="hdr hdr-teal">
+              <svg
+                class="hdr-pat"
+                width="300"
+                height="200"
+                viewBox="0 0 300 200"
+              >
+                <rect
+                  x="20"
+                  y="20"
+                  width="120"
+                  height="80"
+                  rx="8"
+                  stroke="white"
+                  stroke-width=".8"
+                  fill="none"
+                />
+                <circle
+                  cx="220"
+                  cy="60"
+                  r="40"
+                  stroke="white"
+                  stroke-width=".8"
+                  fill="none"
+                />
+              </svg>
+              <svg class="hdr-ico" width="95" height="95" viewBox="0 0 95 95">
+                <rect
+                  x="12"
+                  y="18"
+                  width="60"
+                  height="44"
+                  rx="8"
+                  fill="white"
+                  opacity=".12"
+                />
+                <circle cx="72" cy="42" r="12" fill="white" opacity=".18" />
+              </svg>
+              <div class="hdr-c">
+                <div class="hdr-tag">Scenario — Let's Think Together</div>
+                <div class="hdr-title">THE HARMLESS<br />POST?</div>
+                <div class="hdr-sub">A small update. A bigger signal.</div>
+              </div>
+            </div>
+            <div class="body">
+              <div class="sc-box">
+                <div class="sc-lbl">The Situation</div>
+                <div class="sc-txt">
+                  A team has just wrapped up a promising pitch with a potential
+                  client. The discussion went well, but the deal is still in an
+                  early stage as nothing has been confirmed, announced, or
+                  approved. Later that day, one team member thinks of posting a
+                  casual update on LinkedIn: “Exciting pitch today with ABC
+                  leading organization. Big things coming soon!” The post does
+                  not mention the client name, pricing, or any confidential
+                  document. However, the photo in the background shows part of
+                  the pitch deck, the location is tagged, and the product
+                  category is easy to guess.
+                </div>
+              </div>
+              <p
+                style="
+                  font-size: 14px;
+                  font-weight: 600;
+                  color: var(--text);
+                  margin-bottom: 0.5rem;
+                "
+              >
+                What's the right call?
+              </p>
+              <div class="q-opts" id="q4opts">
+                <button class="q-opt" onclick="ansQ(this, 'q4', 'q4opts', 0)">
+                  Post it — no confidential document or client name of the ABC
+                  organization is visible
+                </button>
+                <button class="q-opt" onclick="ansQ(this, 'q4', 'q4opts', 1)">
+                  Remove the location tag and post it anyway
+                </button>
+                <button class="q-opt" onclick="ansQ(this, 'q4', 'q4opts', 2)">
+                  Keep it private until the activity is officially approved for
+                  sharing
+                </button>
+                <button class="q-opt" onclick="ansQ(this, 'q4', 'q4opts', 3)">
+                  Share it only from a personal account because it is not an
+                  official company post
+                </button>
+              </div>
+              <div class="q-fb" id="q4fb"></div>
+              <div class="sc-box" style="margin-top: 0.75rem">
+                <div class="sc-lbl">Final takeaway</div>
+                <div class="sc-txt">
+                  Before a deal is public, even a harmless-looking post can
+                  become a signal to competitors.
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- S7: MAVERICK EXAMPLE 2 -->
+        <div class="slide" id="s7">
+          <div class="card">
+            <div class="hdr hdr-green hdr-special">
+              <svg
+                class="hdr-pat"
+                width="300"
+                height="200"
+                viewBox="0 0 300 200"
+              >
+                <circle
+                  cx="80"
+                  cy="80"
+                  r="52"
+                  stroke="white"
+                  stroke-width="1"
+                  fill="none"
+                />
+                <rect
+                  x="150"
+                  y="20"
+                  width="100"
+                  height="80"
+                  rx="12"
+                  stroke="white"
+                  stroke-width=".8"
+                  fill="none"
+                />
+                <line
+                  x1="0"
+                  y1="180"
+                  x2="300"
+                  y2="20"
+                  stroke="white"
+                  stroke-width=".5"
+                />
+              </svg>
+              <svg class="hdr-ico" width="95" height="95" viewBox="0 0 95 95">
+                <rect
+                  x="18"
+                  y="22"
+                  width="60"
+                  height="44"
+                  rx="10"
+                  fill="white"
+                  opacity=".14"
+                />
+                <circle cx="64" cy="40" r="8" fill="white" opacity=".6" />
+                <rect
+                  x="24"
+                  y="34"
+                  width="24"
+                  height="10"
+                  rx="4"
+                  fill="white"
+                  opacity=".6"
+                />
+                <rect
+                  x="24"
+                  y="48"
+                  width="34"
+                  height="14"
+                  rx="5"
+                  fill="white"
+                  opacity=".3"
+                />
+                <path
+                  d="M28 62h20"
+                  stroke="white"
+                  stroke-width="2"
+                  opacity=".7"
+                />
+              </svg>
+              <div class="hdr-c">
+                <div class="hdr-logo">
+                  <div class="hdr-logo-ico">
+                    <img
+                      src="https://raw.githubusercontent.com/MaverickSimulation/Pillars-of-Our-Values/main/maverick%20logo.png"
+                      alt="Maverick logo"
+                    />
+                  </div>
+                  <div>
+                    <div class="hdr-logo-name">Maverick</div>
+                    <div class="hdr-logo-text">Social Media Example</div>
+                  </div>
+                </div>
+                <div class="hdr-tag">Maverick Social Media</div>
+                <div class="hdr-title">PRESALES SHOULD STAY PRIVATE</div>
+                <div class="hdr-sub">
+                  Personal social posts about presales or demo activity can hurt
+                  Maverick’s prospects.
+                </div>
+              </div>
+            </div>
+            <div class="body">
+              <div class="badges">
+                <span class="badge b-red">Personal social media</span>
+                <span class="badge b-amber">Premises activity shared</span>
+                <span class="badge b-blue">Prospect orders at risk</span>
+              </div>
+              <div class="tl">
+                <div class="tl-i">
+                  <div class="tl-d tl-d-r"></div>
+                  <div class="tl-t">
+                    Uploading pictures of presales and demo activities being
+                    done at our or the customer's premise to personal social
+                    media discloses our activities to competitors and harms our
+                    prospects.
+                  </div>
+                </div>
+                <div class="tl-i">
+                  <div class="tl-d tl-d-b"></div>
+                    Sharing presales content personally is not permitted. We
+                    protect our pipeline by keeping early-stage work
+                    confidential until it is authorised for public visibility.
+                </div>
+                <div class="tl-i">
+                  <div class="tl-d tl-d-r"></div>
+                  <div class="tl-t">
+                    <div class="tl-d tl-d-b"></div>
+                    If any team member wants to share anything, the right time
+                    is after post-installation. When posting, tag Maverick's
+                    official page or send the collaboration request through the
+                    proper channel. If you are unsure, ask your manager or the
+                    marketing team for guidance before posting.
+                  </div>
+                </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- S7: CASE STUDY SAMSUNG -->
+        <div class="slide" id="s8">
+          <div class="card">
+            <div class="hdr hdr-case">
+              <svg
+                class="hdr-pat"
+                width="320"
+                height="200"
+                viewBox="0 0 320 200"
+              >
+                <rect
+                  x="110"
+                  y="18"
+                  width="150"
+                  height="110"
+                  rx="12"
+                  stroke="white"
+                  stroke-width="1"
+                  fill="none"
+                />
+                <rect
+                  x="128"
+                  y="36"
+                  width="114"
+                  height="76"
+                  rx="8"
+                  stroke="white"
+                  stroke-width=".5"
+                  fill="none"
+                />
+                <circle
+                  cx="55"
+                  cy="160"
+                  r="38"
+                  stroke="white"
+                  stroke-width="1"
+                  fill="none"
+                />
+                <line
+                  x1="0"
+                  y1="130"
+                  x2="320"
+                  y2="130"
+                  stroke="white"
+                  stroke-width=".5"
+                />
+              </svg>
+              <svg class="hdr-ico" width="90" height="90" viewBox="0 0 90 90">
+                <rect
+                  x="5"
+                  y="15"
+                  width="60"
+                  height="60"
+                  rx="6"
+                  fill="white"
+                  opacity=".15"
+                  stroke="white"
+                  stroke-width="1.5"
+                />
+                <rect
+                  x="12"
+                  y="22"
+                  width="46"
+                  height="36"
+                  rx="3"
+                  fill="white"
+                  opacity=".12"
+                />
+                <path
+                  d="M16 30h38M16 37h26M16 44h32"
+                  stroke="white"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  opacity=".6"
+                />
+                <circle cx="68" cy="60" r="18" fill="white" opacity=".9" />
+                <path
+                  d="M61 60h14M68 53v14"
+                  stroke="#0D3259"
+                  stroke-width="2.5"
+                  stroke-linecap="round"
+                />
+                <line
+                  x1="64"
+                  y1="56"
+                  x2="72"
+                  y2="64"
+                  stroke="#0D3259"
+                  stroke-width="1.5"
+                />
+              </svg>
+              <div class="hdr-c">
+                <div class="hdr-tag">Case Study 1 · 2023 · Technology</div>
+                <div class="case-co">
+                  <div class="case-logo">S</div>
+                  <div class="case-n">SAMSUNG + CHATGPT</div>
+                </div>
+                <div class="hdr-sub">
+                  Three engineers. Three prompts. Proprietary IP — potentially
+                  gone forever.
+                </div>
+              </div>
+            </div>
+            <div class="body">
+              <div class="badges">
+                <span class="badge b-red">Chip designs leaked to AI</span>
+                <span class="badge b-amber"
+                  >Internal meeting recordings uploaded</span
+                >
+                <span class="badge b-blue"
+                  >Company-wide ChatGPT ban followed</span
+                >
+              </div>
+              <div class="tl">
+                <div class="tl-i">
+                  <div class="tl-d tl-d-b"></div>
+                  <div class="tl-t">
+                    <strong>The context:</strong> In early 2023, Samsung lifted
+                    its internal ban on AI tools. Within weeks, three separate
+                    incidents occurred across different teams.
+                  </div>
+                </div>
+                <div class="tl-i">
+                  <div class="tl-d tl-d-r"></div>
+                  <div class="tl-t">
+                    <strong>Engineer #1</strong> pasted proprietary source code
+                    into ChatGPT to help debug a semiconductor database tool — a
+                    task that felt completely routine.
+                  </div>
+                </div>
+                <div class="tl-i">
+                  <div class="tl-d tl-d-r"></div>
+                  <div class="tl-t">
+                    <strong>Engineer #2</strong> uploaded confidential meeting
+                    notes for a summary. Those recordings included internal
+                    product strategy and decision-making.
+                  </div>
+                </div>
+                <div class="tl-i">
+                  <div class="tl-d tl-d-r"></div>
+                  <div class="tl-t">
+                    <strong>Engineer #3</strong> pasted chip design
+                    specifications to optimise test sequences. The specs
+                    included unpublished intellectual property.
+                  </div>
+                </div>
+                <div class="tl-i">
+                  <div class="tl-d tl-d-b"></div>
+                  <div class="tl-t">
+                    <strong>The problem:</strong> ChatGPT's default settings at
+                    the time used conversations to train its model. That
+                    proprietary code and those strategy notes potentially
+                    entered a system accessible by millions of users worldwide —
+                    and cannot be deleted.
+                  </div>
+                </div>
+              </div>
+              <div class="les-b">
+                <svg
+                  width="18"
+                  height="18"
+                  viewBox="0 0 18 18"
+                  fill="none"
+                  style="flex-shrink: 0; margin-top: 2px"
+                >
+                  <circle
+                    cx="9"
+                    cy="9"
+                    r="8"
+                    stroke="#2E7D32"
+                    stroke-width="1.5"
+                  />
+                  <path
+                    d="M5.5 9l2.5 2.5 5-5"
+                    stroke="#2E7D32"
+                    stroke-width="1.5"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+                <div>
+                  <div class="les-lbl">What this means for us</div>
+                  <p>
+                    AI tools are not a private notepad. Default settings on most
+                    platforms allow training on your inputs. Always verify
+                    training is off — and when in doubt, anonymise before
+                    pasting anything.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- S8: CASE STUDY TESLA -->
+        <div class="slide" id="s9">
+          <div class="card">
+            <div class="hdr hdr-case">
+              <svg
+                class="hdr-pat"
+                width="300"
+                height="200"
+                viewBox="0 0 300 200"
+              >
+                <polygon
+                  points="150,10 285,185 15,185"
+                  stroke="white"
+                  stroke-width="1"
+                  fill="none"
+                />
+                <polygon
+                  points="150,40 255,175 45,175"
+                  stroke="white"
+                  stroke-width=".5"
+                  fill="none"
+                />
+                <circle
+                  cx="240"
+                  cy="35"
+                  r="22"
+                  stroke="white"
+                  stroke-width="1"
+                  fill="none"
+                />
+              </svg>
+              <svg class="hdr-ico" width="95" height="95" viewBox="0 0 95 95">
+                <circle
+                  cx="47"
+                  cy="30"
+                  r="16"
+                  fill="white"
+                  opacity=".15"
+                  stroke="white"
+                  stroke-width="1.5"
+                />
+                <path
+                  d="M25 72c0-12 10-20 22-20s22 8 22 20"
+                  stroke="white"
+                  stroke-width="2"
+                  fill="none"
+                  stroke-linecap="round"
+                />
+                <rect
+                  x="28"
+                  y="55"
+                  width="40"
+                  height="28"
+                  rx="5"
+                  fill="white"
+                  opacity=".15"
+                  stroke="white"
+                  stroke-width="1.5"
+                />
+                <path
+                  d="M36 66h24M36 72h16"
+                  stroke="white"
+                  stroke-width="1.5"
+                  stroke-linecap="round"
+                  opacity=".6"
+                />
+                <path
+                  d="M58 62l8 8M66 62l-8 8"
+                  stroke="white"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                />
+              </svg>
+              <div class="hdr-c">
+                <div class="hdr-tag">Case Study 2 · 2023 · HR Security</div>
+                <div class="case-co">
+                  <div class="case-logo">HR</div>
+                  <div class="case-n">
+                    SLATER + GORDON : PAYROLL DATA MISHAP
+                  </div>
+                </div>
+                <div class="hdr-sub">
+                  One shared folder. One wrong access setting. Thousands of
+                  employee records exposed.
+                </div>
+              </div>
+            </div>
+            <div class="body">
+              <div class="badges">
+                <span class="badge b-red">900+ employee records exposed</span>
+                <span class="badge b-amber"
+                  >Salaries, IDs & bank details leaked</span
+                >
+                <span class="badge b-blue"
+                  >Access revoked, policy controls tightened</span
+                >
+              </div>
+              <div class="case-media">
+                <img
+                  src="https://raw.githubusercontent.com/MaverickSimulation/learning-and-development/main/Slater%20and%20Gordon.png"
+                  alt="News bulletin screenshot"
+                />
+              </div>
+              <div class="tl">
+                <div class="tl-i">
+                  <div class="tl-d tl-d-r"></div>
+                  <div class="tl-t">
+                    <strong>What happened:</strong> An HR payroll spreadsheet
+                    was placed in a shared collaboration folder without proper
+                    access restrictions. People who were not authorized to see
+                    it could open the file.
+                  </div>
+                </div>
+                <div class="tl-i">
+                  <div class="tl-d tl-d-r"></div>
+                  <div class="tl-t">
+                    <strong>What was in the data:</strong> Full names, job
+                    titles, salary amounts, employee IDs, bank details, and
+                    contact information for thousands of current and former
+                    employees.
+                  </div>
+                </div>
+                <div class="tl-i">
+                  <div class="tl-d tl-d-r"></div>
+                  <div class="tl-t">
+                    <strong>The issue:</strong> Sensitive employee information
+                    was treated like normal project content instead of
+                    confidential HR material. The sharing settings bypassed the
+                    authorization controls that protect people.
+                  </div>
+                </div>
+                <div class="tl-i">
+                  <div class="tl-d tl-d-r"></div>
+                  <div class="tl-t">
+                    <strong>The standard:</strong> Sensitive employee data
+                    should only be stored in approved systems and shared with
+                    explicit authorization. Always verify who can access a file
+                    before sharing it.
+                  </div>
+                </div>
+                <div class="tl-i">
+                  <div class="tl-d tl-d-b"></div>
+                  <div class="tl-t">
+                    <strong>The outcome:</strong> Access was revoked, impacted
+                    employees were notified, and controls were strengthened. The
+                    harm came from the unauthorized exposure, not from any
+                    secondary intent.
+                  </div>
+                </div>
+              </div>
+              <div class="les-b">
+                <svg
+                  width="18"
+                  height="18"
+                  viewBox="0 0 18 18"
+                  fill="none"
+                  style="flex-shrink: 0; margin-top: 2px"
+                >
+                  <circle
+                    cx="9"
+                    cy="9"
+                    r="8"
+                    stroke="#2E7D32"
+                    stroke-width="1.5"
+                  />
+                  <path
+                    d="M5.5 9l2.5 2.5 5-5"
+                    stroke="#2E7D32"
+                    stroke-width="1.5"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+                <div>
+                  <div class="les-lbl">The key point</div>
+                  <p>
+                    Even with good intentions, sharing internal data —
+                    especially personal data about colleagues — causes real harm
+                    to real people. The law follows the act, not the
+                    justification behind it.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- S9: CASE STUDY UBER -->
+        <div class="slide" id="s10">
+          <div class="card">
+            <div class="hdr hdr-case">
+              <svg
+                class="hdr-pat"
+                width="300"
+                height="200"
+                viewBox="0 0 300 200"
+              >
+                <rect
+                  x="130"
+                  y="12"
+                  width="80"
+                  height="80"
+                  rx="8"
+                  stroke="white"
+                  stroke-width="1"
+                  fill="none"
+                  transform="rotate(18 170 52)"
+                />
+                <rect
+                  x="100"
+                  y="90"
+                  width="100"
+                  height="80"
+                  rx="8"
+                  stroke="white"
+                  stroke-width=".5"
+                  fill="none"
+                  transform="rotate(-14 150 130)"
+                />
+                <circle
+                  cx="50"
+                  cy="55"
+                  r="28"
+                  stroke="white"
+                  stroke-width="1"
+                  fill="none"
+                />
+              </svg>
+              <svg class="hdr-ico" width="95" height="95" viewBox="0 0 95 95">
+                <rect
+                  x="8"
+                  y="20"
+                  width="58"
+                  height="60"
+                  rx="8"
+                  fill="white"
+                  opacity=".15"
+                  stroke="white"
+                  stroke-width="1.5"
+                />
+                <path
+                  d="M18 38h38M18 47h26M18 56h32"
+                  stroke="white"
+                  stroke-width="1.5"
+                  stroke-linecap="round"
+                  opacity=".5"
+                />
+                <circle
+                  cx="73"
+                  cy="28"
+                  r="18"
+                  fill="white"
+                  opacity=".2"
+                  stroke="white"
+                  stroke-width="1.5"
+                />
+                <path
+                  d="M64 28h18"
+                  stroke="white"
+                  stroke-width="2.5"
+                  stroke-linecap="round"
+                />
+                <path
+                  d="M73 20v16"
+                  stroke="white"
+                  stroke-width="2.5"
+                  stroke-linecap="round"
+                  opacity=".3"
+                />
+              </svg>
+              <div class="hdr-c">
+                <div class="hdr-tag">
+                  Case Study 3 · 2016–2022 · Tech / Consumer
+                </div>
+                <div class="case-co">
+                  <div class="case-logo">U</div>
+                  <div class="case-n">UBER — THE COVER-UP</div>
+                </div>
+                <div class="hdr-sub">
+                  57 million people's data breached. The instinct was to hide
+                  it.
+                </div>
+              </div>
+            </div>
+            <div class="body">
+              <div class="badges">
+                <span class="badge b-red">57M users & drivers affected</span>
+                <span class="badge b-amber">$100K paid to silence hackers</span>
+                <span class="badge b-blue"
+                  >CSO convicted on federal charges</span
+                >
+              </div>
+              <div class="case-media">
+                <img
+                  src="https://raw.githubusercontent.com/MaverickSimulation/learning-and-development/main/uber%20case%20study.png"
+                  alt="Uber case study news bulletin"
+                />
+              </div>
+              <div class="tl">
+                <div class="tl-i">
+                  <div class="tl-d tl-d-r"></div>
+                  <div class="tl-t">
+                    <strong>2016 — The breach:</strong> Hackers accessed names,
+                    emails, and phone numbers of 57 million Uber users and
+                    drivers globally. This required immediate disclosure to
+                    regulators.
+                  </div>
+                </div>
+                <div class="tl-i">
+                  <div class="tl-d tl-d-r"></div>
+                  <div class="tl-t">
+                    <strong>The decision:</strong> Uber's leadership paid the
+                    hackers $100,000 in Bitcoin to delete the data and stay
+                    silent. They hid the breach from regulators and the public
+                    for over a year.
+                  </div>
+                </div>
+                <div class="tl-i">
+                  <div class="tl-d tl-d-r"></div>
+                  <div class="tl-t">
+                    <strong>2022 — It came out:</strong> The cover-up was
+                    eventually disclosed. Uber's Chief Security Officer Joe
+                    Sullivan was convicted of federal obstruction of justice —
+                    one of the first such convictions in a cybersecurity case.
+                  </div>
+                </div>
+                <div class="tl-i">
+                  <div class="tl-d tl-d-b"></div>
+                  <div class="tl-t">
+                    <strong>The point:</strong> The breach itself may have been
+                    manageable. The cover-up was not. The instinct to stay
+                    silent and protect the company made everything dramatically
+                    worse — for the company, for individuals involved, and for
+                    57 million people.
+                  </div>
+                </div>
+              </div>
+              <div class="les-b">
+                <svg
+                  width="18"
+                  height="18"
+                  viewBox="0 0 18 18"
+                  fill="none"
+                  style="flex-shrink: 0; margin-top: 2px"
+                >
+                  <circle
+                    cx="9"
+                    cy="9"
+                    r="8"
+                    stroke="#2E7D32"
+                    stroke-width="1.5"
+                  />
+                  <path
+                    d="M5.5 9l2.5 2.5 5-5"
+                    stroke="#2E7D32"
+                    stroke-width="1.5"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+                <div>
+                  <div class="les-lbl">Why speak-up culture matters</div>
+                  <p>
+                    Organisations that handle breaches well are the ones where
+                    people feel safe raising problems early — not scared of
+                    blame. That's the culture this session is helping us build.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- S10: AI SCENARIO -->
+        <div class="slide" id="s11">
+          <div class="card">
+            <div class="hdr hdr-amber">
+              <svg
+                class="hdr-pat"
+                width="280"
+                height="200"
+                viewBox="0 0 280 200"
+              >
+                <circle
+                  cx="210"
+                  cy="90"
+                  r="75"
+                  stroke="white"
+                  stroke-width="1.5"
+                  fill="none"
+                />
+                <circle
+                  cx="210"
+                  cy="90"
+                  r="105"
+                  stroke="white"
+                  stroke-width=".5"
+                  fill="none"
+                />
+                <line
+                  x1="0"
+                  y1="90"
+                  x2="280"
+                  y2="90"
+                  stroke="white"
+                  stroke-width=".5"
+                />
+                <line
+                  x1="140"
+                  y1="0"
+                  x2="280"
+                  y2="200"
+                  stroke="white"
+                  stroke-width=".5"
+                />
+              </svg>
+              <svg class="hdr-ico" width="95" height="85" viewBox="0 0 95 85">
+                <rect
+                  x="5"
+                  y="10"
+                  width="60"
+                  height="46"
+                  rx="6"
+                  fill="white"
+                  opacity=".15"
+                  stroke="white"
+                  stroke-width="1.5"
+                />
+                <rect
+                  x="12"
+                  y="17"
+                  width="46"
+                  height="32"
+                  rx="3"
+                  fill="white"
+                  opacity=".12"
+                />
+                <path
+                  d="M16 26h38M16 33h24M16 40h30"
+                  stroke="white"
+                  stroke-width="1.5"
+                  stroke-linecap="round"
+                  opacity=".5"
+                />
+                <path
+                  d="M30 58v10"
+                  stroke="white"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  opacity=".4"
+                />
+                <rect
+                  x="15"
+                  y="68"
+                  width="30"
+                  height="3"
+                  rx="1.5"
+                  fill="white"
+                  opacity=".3"
+                />
+                <!-- AI robot -->
+                <circle
+                  cx="72"
+                  cy="40"
+                  r="18"
+                  fill="white"
+                  opacity=".18"
+                  stroke="white"
+                  stroke-width="1.5"
+                />
+                <circle cx="66" cy="37" r="3" fill="white" opacity=".7" />
+                <circle cx="78" cy="37" r="3" fill="white" opacity=".7" />
+                <path
+                  d="M66 46 Q72 50 78 46"
+                  stroke="white"
+                  stroke-width="1.5"
+                  stroke-linecap="round"
+                  fill="none"
+                  opacity=".7"
+                />
+                <path
+                  d="M60 30l-6-6M84 30l6-6"
+                  stroke="white"
+                  stroke-width="1.5"
+                  stroke-linecap="round"
+                  opacity=".4"
+                />
+              </svg>
+              <div class="hdr-c">
+                <div class="hdr-tag">Interactive Scenario</div>
+                <div class="hdr-title">THE AI<br />SHORTCUT</div>
+                <div class="hdr-sub">
+                  A situation that comes up for almost everyone
+                </div>
+              </div>
+            </div>
+            <div class="body">
+              <div class="sc-box">
+                <div class="sc-lbl">The Situation</div>
+                <div class="sc-txt">
+                  You're drafting a product update for a client. The document
+                  includes the client's hospital/organisation name, their
+                  patient count, and key clinical outcome metrics. You want to
+                  use an AI writing tool to sharpen the language. What do you
+                  do?
+                </div>
+              </div>
+              <p
+                style="
+                  font-size: 14px;
+                  font-weight: 600;
+                  color: var(--text);
+                  margin-bottom: 0.5rem;
+                "
+              >
+                What's the right call?
+              </p>
+              <div class="q-opts" id="q2opts">
+                <button class="q-opt" onclick="ansQ(this, 'q2', 'q2opts', 0)">
+                  Paste it in directly — the tool says it's HIPAA-compliant
+                </button>
+                <button class="q-opt" onclick="ansQ(this, 'q2', 'q2opts', 1)">
+                  Replace the client name and specific numbers with
+                  placeholders, then paste
+                </button>
+                <button class="q-opt" onclick="ansQ(this, 'q2', 'q2opts', 2)">
+                  Verify that training is disabled on the tool first, then paste
+                  the full draft
+                </button>
+                <button class="q-opt" onclick="ansQ(this, 'q2', 'q2opts', 3)">
+                  Both — sanitise the data AND verify training settings before
+                  using the tool
+                </button>
+              </div>
+              <div class="q-fb" id="q2fb"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- S11: THREE COMMITMENTS -->
+        <div class="slide" id="s12">
+          <div class="card">
+            <div class="hdr hdr-blue">
+              <svg
+                class="hdr-pat"
+                width="300"
+                height="200"
+                viewBox="0 0 300 200"
+              >
+                <line
+                  x1="0"
+                  y1="0"
+                  x2="300"
+                  y2="200"
+                  stroke="white"
+                  stroke-width=".5"
+                />
+                <line
+                  x1="100"
+                  y1="0"
+                  x2="400"
+                  y2="200"
+                  stroke="white"
+                  stroke-width=".5"
+                />
+                <line
+                  x1="-100"
+                  y1="0"
+                  x2="200"
+                  y2="200"
+                  stroke="white"
+                  stroke-width=".5"
+                />
+                <circle
+                  cx="55"
+                  cy="55"
+                  r="32"
+                  stroke="white"
+                  stroke-width="1"
+                  fill="none"
+                />
+                <circle
+                  cx="230"
+                  cy="145"
+                  r="42"
+                  stroke="white"
+                  stroke-width="1"
+                  fill="none"
+                />
+              </svg>
+              <div class="hdr-c">
+                <div class="hdr-tag">Our Code of Conduct</div>
+                <div class="hdr-title">OUR<br />COMMITMENTS</div>
+                <div class="hdr-sub">
+                  Not rules handed down — shared responsibilities we hold
+                  together
+                </div>
+              </div>
+            </div>
+            <div class="body">
+              <div class="cg">
+                <div class="cc">
+                  <div class="cc-ico">
+                    <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
+                      <rect
+                        x="2"
+                        y="6"
+                        width="34"
+                        height="26"
+                        rx="5"
+                        fill="#E3F2FD"
+                        stroke="#1565C0"
+                        stroke-width="1.5"
+                      />
+                      <rect
+                        x="7"
+                        y="11"
+                        width="24"
+                        height="16"
+                        rx="2"
+                        fill="#BBDEFB"
+                      />
+                      <rect
+                        x="18"
+                        y="34"
+                        width="10"
+                        height="5"
+                        fill="#E3F2FD"
+                      />
+                      <rect
+                        x="12"
+                        y="39"
+                        width="22"
+                        height="3"
+                        rx="1.5"
+                        fill="#BBDEFB"
+                      />
+                      <!-- Phone -->
+                      <rect
+                        x="30"
+                        y="24"
+                        width="16"
+                        height="22"
+                        rx="3"
+                        fill="#1565C0"
+                      />
+                      <circle cx="38" cy="43" r="2" fill="white" opacity=".5" />
+                      <!-- X -->
+                      <line
+                        x1="27"
+                        y1="22"
+                        x2="48"
+                        y2="46"
+                        stroke="white"
+                        stroke-width="2.5"
+                        stroke-linecap="round"
+                      />
+                      <line
+                        x1="48"
+                        y1="22"
+                        x2="27"
+                        y2="46"
+                        stroke="white"
+                        stroke-width="2.5"
+                        stroke-linecap="round"
+                      />
+                    </svg>
+                  </div>
+                  <div class="cc-ttl">No screen photography</div>
+                  <div class="cc-txt">
+                    Never photograph or record work screens to share externally
+                    — with anyone. Describe concepts verbally instead.
+                  </div>
+                </div>
+                <div class="cc">
+                  <div class="cc-ico">
+                    <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
+                      <rect
+                        x="4"
+                        y="8"
+                        width="32"
+                        height="28"
+                        rx="4"
+                        fill="#E3F2FD"
+                        stroke="#1565C0"
+                        stroke-width="1.5"
+                      />
+                      <rect
+                        x="8"
+                        y="14"
+                        width="24"
+                        height="5"
+                        rx="2.5"
+                        fill="#90CAF9"
+                      />
+                      <rect
+                        x="8"
+                        y="23"
+                        width="16"
+                        height="5"
+                        rx="2.5"
+                        fill="#90CAF9"
+                      />
+                      <!-- Mask box -->
+                      <rect
+                        x="16"
+                        y="20"
+                        width="20"
+                        height="12"
+                        rx="3"
+                        fill="#1565C0"
+                      />
+                      <!-- Bracket placeholders -->
+                      <text
+                        x="26"
+                        y="30"
+                        text-anchor="middle"
+                        font-size="8"
+                        fill="white"
+                        font-family="Courier New,monospace"
+                      >
+                        [ ]
+                      </text>
+                    </svg>
+                  </div>
+                  <div class="cc-ttl">Sanitise before AI</div>
+                  <div class="cc-txt">
+                    Replace names, client IDs, and specifics with placeholders
+                    before using any AI tool. Every time.
+                  </div>
+                </div>
+                <div class="cc">
+                  <div class="cc-ico">
+                    <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
+                      <circle
+                        cx="24"
+                        cy="24"
+                        r="18"
+                        fill="#E3F2FD"
+                        stroke="#1565C0"
+                        stroke-width="1.5"
+                      />
+                      <rect
+                        x="18"
+                        y="19"
+                        width="12"
+                        height="14"
+                        rx="2"
+                        fill="#BBDEFB"
+                        stroke="#1565C0"
+                        stroke-width="1.2"
+                      />
+                      <rect
+                        x="20"
+                        y="14"
+                        width="8"
+                        height="8"
+                        rx="4"
+                        stroke="#1565C0"
+                        stroke-width="1.2"
+                        fill="none"
+                      />
+                      <!-- Toggle on -->
+                      <rect
+                        x="28"
+                        y="32"
+                        width="14"
+                        height="7"
+                        rx="3.5"
+                        fill="#1565C0"
+                        stroke="none"
+                      />
+                      <circle cx="38" cy="35.5" r="3" fill="white" />
+                    </svg>
+                  </div>
+                  <div class="cc-ttl">Verify AI settings</div>
+                  <div class="cc-txt">
+                    Check that model training is disabled before every work
+                    session in any AI tool. When in doubt — don't paste.
+                  </div>
+                </div>
+                <div class="cc">
+                  <div class="cc-ico">
+                    <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
+                      <rect
+                        x="8"
+                        y="10"
+                        width="32"
+                        height="28"
+                        rx="6"
+                        fill="#E3F2FD"
+                        stroke="#1565C0"
+                        stroke-width="1.5"
+                      />
+                      <path
+                        d="M14 18h20"
+                        stroke="#1565C0"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                      />
+                      <path
+                        d="M14 26h10"
+                        stroke="#1565C0"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                      />
+                      <path
+                        d="M14 34h8"
+                        stroke="#1565C0"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                      />
+                      <circle cx="36" cy="24" r="8" fill="#90CAF9" />
+                      <path
+                        d="M33 24l2 2 4-4"
+                        stroke="white"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      />
+                    </svg>
+                  </div>
+                  <div class="cc-ttl">Share with proper access</div>
+                  <div class="cc-txt">
+                    Only share sensitive internal data in approved places with
+                    people who need it for their work. If someone doesn't need
+                    the data, they should not have access.
+                  </div>
+                </div>
+                <div class="cc">
+                  <div class="cc-ico">
+                    <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
+                      <rect
+                        x="6"
+                        y="12"
+                        width="36"
+                        height="22"
+                        rx="5"
+                        fill="#E3F2FD"
+                        stroke="#1565C0"
+                        stroke-width="1.5"
+                      />
+                      <path
+                        d="M16 18h16"
+                        stroke="#1565C0"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                      />
+                      <path
+                        d="M16 26h10"
+                        stroke="#1565C0"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                      />
+                      <path
+                        d="M10 36h28"
+                        stroke="#1565C0"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                      />
+                      <circle cx="17" cy="32" r="2" fill="#1565C0" />
+                      <circle cx="31" cy="32" r="2" fill="#1565C0" />
+                    </svg>
+                  </div>
+                  <div class="cc-ttl">Escalate securely</div>
+                  <div class="cc-txt">
+                    If you see a potential privacy issue, raise it through the
+                    secure channels the firm has provided — not by sharing the
+                    data more widely.
+                  </div>
+                </div>
+              </div>
+              <div class="div"></div>
               <div class="info-b">
+                <svg
+                  width="18"
+                  height="18"
+                  viewBox="0 0 18 18"
+                  fill="none"
+                  style="flex-shrink: 0"
+                >
+                  <circle
+                    cx="9"
+                    cy="9"
+                    r="8"
+                    stroke="#1565C0"
+                    stroke-width="1.5"
+                  />
+                  <path
+                    d="M9 8v5M9 6v.5"
+                    stroke="#1565C0"
+                    stroke-width="1.5"
+                    stroke-linecap="round"
+                  />
+                </svg>
                 <p>
-                  <strong>If any team member wants to share anything,</strong> the right time
-                  is after post-installation. When posting, tag Maverick's
-                  official page or send the collaboration request through the
-                  proper channel. If you are unsure, ask your manager or the
-                  marketing team for guidance before posting.
+                  These commitments are the difference between an organisation
+                  that doctors and clients deeply trust — and one that they
+                  don't. Small actions. Large consequences.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- S10: AI SETTINGS GUIDE -->
+        <div class="slide" id="s13">
+          <div class="card">
+            <div class="hdr hdr-blue">
+              <svg
+                class="hdr-pat"
+                width="300"
+                height="200"
+                viewBox="0 0 300 200"
+              >
+                <rect
+                  x="70"
+                  y="20"
+                  width="160"
+                  height="120"
+                  rx="12"
+                  stroke="white"
+                  stroke-width="1"
+                  fill="none"
+                />
+                <rect
+                  x="90"
+                  y="40"
+                  width="120"
+                  height="80"
+                  rx="8"
+                  stroke="white"
+                  stroke-width=".5"
+                  fill="none"
+                />
+                <circle
+                  cx="252"
+                  cy="168"
+                  r="32"
+                  stroke="white"
+                  stroke-width="1"
+                  fill="none"
+                />
+              </svg>
+              <div class="hdr-c">
+                <div class="hdr-tag">Practical Guidance</div>
+                <div class="hdr-title">AI PRIVACY<br />SETTINGS GUIDE</div>
+                <div class="hdr-sub">
+                  Where to look on the four tools used most widely
+                </div>
+              </div>
+            </div>
+            <div class="body">
+              <div class="ai-g">
+                <div class="ai-c">
+                  <div
+                    class="ai-logo"
+                    style="background: #e3f2fd; color: #1565c0"
+                  >
+                    GPT
+                  </div>
+                  <div class="ai-cc">
+                    <div class="ai-n">ChatGPT</div>
+                    <div class="ai-t">
+                      Settings → Data Controls → turn off
+                      <em>"Improve the model for everyone."</em> Team /
+                      Enterprise accounts have training off by default — prefer
+                      these for work.
+                    </div>
+                  </div>
+                </div>
+                <div class="ai-c">
+                  <div
+                    class="ai-logo"
+                    style="background: #fbe9e7; color: #bf360c"
+                  >
+                    C
+                  </div>
+                  <div class="ai-cc">
+                    <div class="ai-n">Claude (Anthropic)</div>
+                    <div class="ai-t">
+                      Settings → Privacy → turn off
+                      <em
+                        >"Allow Anthropic to use my content to improve
+                        Claude."</em
+                      >
+                      Enterprise accounts: training off by default.
+                    </div>
+                  </div>
+                </div>
+                <div class="ai-c">
+                  <div
+                    class="ai-logo"
+                    style="background: #e8f5e9; color: #2e7d32"
+                  >
+                    Co
+                  </div>
+                  <div class="ai-cc">
+                    <div class="ai-n">Microsoft Copilot</div>
+                    <div class="ai-t">
+                      M365 Copilot enterprise licences do not train on your
+                      data. Confirm your licence type with IT before using for
+                      any client data.
+                    </div>
+                  </div>
+                </div>
+                <div class="ai-c">
+                  <div
+                    class="ai-logo"
+                    style="background: #fff3e0; color: #e65100"
+                  >
+                    G
+                  </div>
+                  <div class="ai-cc">
+                    <div class="ai-n">Google Gemini</div>
+                    <div class="ai-t">
+                      Gemini Apps Activity → pause or turn off. Google Workspace
+                      accounts have separate controls — verify with IT before
+                      using for sensitive data.
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="les-b">
+                <svg
+                  width="18"
+                  height="18"
+                  viewBox="0 0 18 18"
+                  fill="none"
+                  style="flex-shrink: 0; margin-top: 2px"
+                >
+                  <circle
+                    cx="9"
+                    cy="9"
+                    r="8"
+                    stroke="#2E7D32"
+                    stroke-width="1.5"
+                  />
+                  <path
+                    d="M5.5 9l2.5 2.5 5-5"
+                    stroke="#2E7D32"
+                    stroke-width="1.5"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+                <div>
+                  <div class="les-lbl">Golden rule</div>
+                  <p>
+                    If you're not 100% certain training is off — anonymise the
+                    data first. Remove all identifiers. This gives you two
+                    layers of protection: safe content AND safe settings.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- S11: BEFORE / AFTER -->
+        <div class="slide" id="s14">
+          <div class="card">
+            <div class="hdr hdr-green">
+              <svg
+                class="hdr-pat"
+                width="300"
+                height="200"
+                viewBox="0 0 300 200"
+              >
+                <line
+                  x1="150"
+                  y1="0"
+                  x2="150"
+                  y2="200"
+                  stroke="white"
+                  stroke-width="1"
+                />
+                <circle
+                  cx="75"
+                  cy="80"
+                  r="45"
+                  stroke="white"
+                  stroke-width=".5"
+                  fill="none"
+                />
+                <circle
+                  cx="225"
+                  cy="120"
+                  r="55"
+                  stroke="white"
+                  stroke-width="1"
+                  fill="none"
+                />
+              </svg>
+              <div class="hdr-c">
+                <div class="hdr-tag">Safe AI Use in Practice</div>
+                <div class="hdr-title">WHAT SAFE<br />ACTUALLY LOOKS LIKE</div>
+                <div class="hdr-sub">
+                  The habit takes about 10 seconds — and protects everything
+                </div>
+              </div>
+            </div>
+            <div class="body">
+              <div class="tc">
+                <div
+                  class="tcc"
+                  style="background: var(--red-p); border: 1px solid #ffcdd2"
+                >
+                  <div class="tcc-lbl tcc-lbl-r">⚠ Before — Risky</div>
+                  <div class="code-blk">
+                    "Rewrite this update for<br /><span class="c-r"
+                      >Acme Hospital</span
+                    >. Patient<br />count: <span class="c-r">12,400</span>. Q3
+                    deviation:<br /><span class="c-r">-4.2%</span>. Lead:
+                    <span class="c-r">Dr Chen</span>.<br />Device ID:
+                    <span class="c-r">SN-4492-X</span>."
+                  </div>
+                </div>
+                <div
+                  class="tcc"
+                  style="background: var(--green-p); border: 1px solid #c8e6c9"
+                >
+                  <div class="tcc-lbl tcc-lbl-g">✓ After — Safe</div>
+                  <div class="code-blk safe">
+                    "Rewrite this update for<br /><span class="c-g"
+                      >[Client Org]</span
+                    >. Patient<br />count: <span class="c-g">[X]</span>. Q3
+                    deviation:<br /><span class="c-g">[Y%]</span>. Lead:
+                    <span class="c-g">[Name]</span>.<br />Device ID:
+                    <span class="c-g">[ID]</span>."
+                  </div>
+                </div>
+              </div>
+              <div class="div"></div>
+              <ul class="rl">
+                <li>
+                  <svg
+                    class="ri"
+                    width="18"
+                    height="18"
+                    viewBox="0 0 18 18"
+                    fill="none"
+                  >
+                    <circle
+                      cx="9"
+                      cy="9"
+                      r="8"
+                      fill="#E8F5E9"
+                      stroke="#2E7D32"
+                      stroke-width="1.5"
+                    />
+                    <path
+                      d="M5.5 9l2.5 2.5 5-5"
+                      stroke="#2E7D32"
+                      stroke-width="1.5"
+                      stroke-linecap="round"
+                    /></svg
+                  >Replace all proper nouns — organisation names, doctor names,
+                  patient names
+                </li>
+                <li>
+                  <svg
+                    class="ri"
+                    width="18"
+                    height="18"
+                    viewBox="0 0 18 18"
+                    fill="none"
+                  >
+                    <circle
+                      cx="9"
+                      cy="9"
+                      r="8"
+                      fill="#E8F5E9"
+                      stroke="#2E7D32"
+                      stroke-width="1.5"
+                    />
+                    <path
+                      d="M5.5 9l2.5 2.5 5-5"
+                      stroke="#2E7D32"
+                      stroke-width="1.5"
+                      stroke-linecap="round"
+                    /></svg
+                  >Replace specific client data and clinical metrics in case of
+                  medical simulator
+                </li>
+                <li>
+                  <svg
+                    class="ri"
+                    width="18"
+                    height="18"
+                    viewBox="0 0 18 18"
+                    fill="none"
+                  >
+                    <circle
+                      cx="9"
+                      cy="9"
+                      r="8"
+                      fill="#E8F5E9"
+                      stroke="#2E7D32"
+                      stroke-width="1.5"
+                    />
+                    <path
+                      d="M5.5 9l2.5 2.5 5-5"
+                      stroke="#2E7D32"
+                      stroke-width="1.5"
+                      stroke-linecap="round"
+                    /></svg
+                  >Remove email addresses, device serial numbers, record IDs,
+                  contract codes
+                </li>
+                <li>
+                  <svg
+                    class="ri"
+                    width="18"
+                    height="18"
+                    viewBox="0 0 18 18"
+                    fill="none"
+                  >
+                    <circle
+                      cx="9"
+                      cy="9"
+                      r="8"
+                      fill="#E8F5E9"
+                      stroke="#2E7D32"
+                      stroke-width="1.5"
+                    />
+                    <path
+                      d="M5.5 9l2.5 2.5 5-5"
+                      stroke="#2E7D32"
+                      stroke-width="1.5"
+                      stroke-linecap="round"
+                    /></svg
+                  >Verify training is off — then proceed, knowing the AI gets
+                  the structure, not the secrets
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- S12: GREY AREA -->
+        <div class="slide" id="s15">
+          <div class="card">
+            <div class="hdr hdr-amber">
+              <svg
+                class="hdr-pat"
+                width="290"
+                height="200"
+                viewBox="0 0 290 200"
+              >
+                <path
+                  d="M0 100 Q145 15 290 100 Q145 185 0 100Z"
+                  stroke="white"
+                  stroke-width="1"
+                  fill="none"
+                />
+                <path
+                  d="M0 100 Q145 40 290 100"
+                  stroke="white"
+                  stroke-width=".5"
+                  fill="none"
+                />
+                <circle
+                  cx="225"
+                  cy="38"
+                  r="26"
+                  stroke="white"
+                  stroke-width="1"
+                  fill="none"
+                />
+              </svg>
+              <div class="hdr-c">
+                <div class="hdr-tag">The Grey Area</div>
+                <div class="hdr-title">THE CASUAL<br />CONVERSATION</div>
+                <div class="hdr-sub">
+                  The hardest situations aren't dramatic — they're ordinary
+                </div>
+              </div>
+            </div>
+            <div class="body">
+              <div class="sc-box">
+                <div class="sc-lbl">The Situation</div>
+                <div class="sc-txt">
+                  A colleague texts you: "My sister is unwell and may be
+                  considering a treatment we are reviewing. Can you share a
+                  general sense of how it's been performing in our latest
+                  cohort? I don't need any specifics — just a rough idea." You
+                  were at the data review meeting this morning.
+                </div>
+              </div>
+              <p
+                style="
+                  font-size: 14px;
+                  font-weight: 600;
+                  color: var(--text);
+                  margin-bottom: 0.5rem;
+                "
+              >
+                What do you do?
+              </p>
+              <div class="q-opts" id="q3opts">
+                <button class="q-opt" onclick="ansQ(this, 'q3', 'q3opts', 0)">
+                  It's okay — the request is vague and from a colleague, so a
+                  general impression is fine.
+                </button>
+                <button class="q-opt" onclick="ansQ(this, 'q3', 'q3opts', 1)">
+                  Not okay — internal clinical data is confidential even if the
+                  request sounds informal or broad.
+                </button>
+                <button class="q-opt" onclick="ansQ(this, 'q3', 'q3opts', 2)">
+                  Only if the information is already public in a study or press
+                  release; meeting data is not.
+                </button>
+                <button class="q-opt" onclick="ansQ(this, 'q3', 'q3opts', 3)">
+                  I would encourage her sister to seek advice from a clinician
+                  who can provide proper, personalised guidance.
+                </button>
+              </div>
+              <div class="q-fb" id="q3fb"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- S13: CORRIDOR TEST -->
+        <div class="slide" id="s16">
+          <div class="card">
+            <div class="hdr hdr-teal">
+              <svg
+                class="hdr-pat"
+                width="300"
+                height="200"
+                viewBox="0 0 300 200"
+              >
+                <path
+                  d="M0 200 L150 0 L300 200Z"
+                  stroke="white"
+                  stroke-width="1"
+                  fill="none"
+                />
+                <path
+                  d="M40 200 L150 38 L260 200"
+                  stroke="white"
+                  stroke-width=".5"
+                  fill="none"
+                />
+                <circle
+                  cx="45"
+                  cy="48"
+                  r="22"
+                  stroke="white"
+                  stroke-width="1"
+                  fill="none"
+                />
+                <circle
+                  cx="262"
+                  cy="28"
+                  r="32"
+                  stroke="white"
+                  stroke-width=".5"
+                  fill="none"
+                />
+              </svg>
+              <div class="hdr-c">
+                <div class="hdr-tag">Practical Mental Tool</div>
+                <div class="hdr-title">THE CORRIDOR<br />TEST</div>
+                <div class="hdr-sub">
+                  A check you can run any time, in any situation
+                </div>
+              </div>
+            </div>
+            <div class="body">
+              <div class="bq">
+                <div class="bq-q">
+                  "If my compliance lead walked past right now and saw exactly
+                  what I'm doing — would I feel completely comfortable
+                  explaining it?"
+                </div>
+                <div class="bq-s">
+                  Yes → carry on. "I'd want to explain myself" → pause, and
+                  check.
+                </div>
+              </div>
+              <div class="div"></div>
+              <div class="mg">
+                <div class="mc">
+                  <div
+                    style="
+                      display: flex;
+                      justify-content: center;
+                      margin-bottom: 8px;
+                    "
+                  >
+                    <svg width="28" height="28" viewBox="0 0 28 28" fill="none">
+                      <circle cx="14" cy="14" r="11" fill="#E3F2FD" />
+                      <path
+                        d="M9 14l3 3 7-6"
+                        stroke="#1565C0"
+                        stroke-width="1.5"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      />
+                    </svg>
+                  </div>
+                  <div class="mc-t">When in doubt — ask</div>
+                  <div class="mc-s">
+                    Your manager, compliance, or the team running this session.
+                    No question is too small — unasked questions are the real
+                    risk.
+                  </div>
+                </div>
+                <div class="mc">
+                  <div
+                    style="
+                      display: flex;
+                      justify-content: center;
+                      margin-bottom: 8px;
+                    "
+                  >
+                    <svg width="28" height="28" viewBox="0 0 28 28" fill="none">
+                      <circle cx="14" cy="14" r="11" fill="#E3F2FD" />
+                      <path
+                        d="M14 8v6l4 4"
+                        stroke="#1565C0"
+                        stroke-width="1.5"
+                        stroke-linecap="round"
+                      />
+                    </svg>
+                  </div>
+                  <div class="mc-t">Speak up early</div>
+                  <div class="mc-s">
+                    If something looks risky — say something. You're not
+                    reporting a person. You're protecting your colleagues,
+                    doctors and your data.
+                  </div>
+                </div>
+                <div class="mc">
+                  <div
+                    style="
+                      display: flex;
+                      justify-content: center;
+                      margin-bottom: 8px;
+                    "
+                  >
+                    <svg width="28" height="28" viewBox="0 0 28 28" fill="none">
+                      <circle cx="14" cy="14" r="11" fill="#E3F2FD" />
+                      <path
+                        d="M9 14l3 3 7-6"
+                        stroke="#1565C0"
+                        stroke-width="1.5"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      />
+                      <path
+                        d="M9 9l10 10"
+                        stroke="#1565C0"
+                        stroke-width="1"
+                        stroke-linecap="round"
+                        opacity=".3"
+                      />
+                    </svg>
+                  </div>
+                  <div class="mc-t">Mistakes — report them</div>
+                  <div class="mc-s">
+                    If you realise you made an error — even a past one —
+                    reporting early is always better than waiting. We're here to
+                    help, not blame.
+                  </div>
+                </div>
+              </div>
+              <div class="info-b" style="margin-top: 0.5rem">
+                <svg
+                  width="18"
+                  height="18"
+                  viewBox="0 0 18 18"
+                  fill="none"
+                  style="flex-shrink: 0"
+                >
+                  <circle
+                    cx="9"
+                    cy="9"
+                    r="8"
+                    stroke="#1565C0"
+                    stroke-width="1.5"
+                  />
+                  <path
+                    d="M9 8v5M9 6v.5"
+                    stroke="#1565C0"
+                    stroke-width="1.5"
+                    stroke-linecap="round"
+                  />
+                </svg>
+                <p>
+                  Organisations that handle privacy well are the ones where
+                  people feel <strong>safe raising concerns early</strong> — not
+                  scared of being blamed. We're part of that culture here at
+                  Maverick.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- S14: PLEDGE -->
+        <div class="slide" id="s17">
+          <div class="card">
+            <div class="hdr hdr-green">
+              <svg
+                class="hdr-pat"
+                width="300"
+                height="200"
+                viewBox="0 0 300 200"
+              >
+                <circle
+                  cx="210"
+                  cy="80"
+                  r="75"
+                  stroke="white"
+                  stroke-width="1"
+                  fill="none"
+                />
+                <circle
+                  cx="210"
+                  cy="80"
+                  r="115"
+                  stroke="white"
+                  stroke-width=".5"
+                  fill="none"
+                />
+                <rect
+                  x="18"
+                  y="18"
+                  width="65"
+                  height="65"
+                  rx="12"
+                  stroke="white"
+                  stroke-width="1"
+                  fill="none"
+                />
+              </svg>
+              <svg
+                class="hdr-ico"
+                width="100"
+                height="100"
+                viewBox="0 0 100 100"
+              >
+                <circle
+                  cx="50"
+                  cy="50"
+                  r="40"
+                  fill="white"
+                  opacity=".12"
+                  stroke="white"
+                  stroke-width="1.5"
+                />
+                <path
+                  d="M30 50L44 64L70 36"
+                  stroke="white"
+                  stroke-width="5"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+              <div class="hdr-c">
+                <div class="hdr-tag">Wrap Up</div>
+                <div class="hdr-title">OUR SHARED<br />COMMITMENT</div>
+                <div class="hdr-sub">
+                  Privacy is the foundation of trust — with data, clients, and
+                  each other
+                </div>
+              </div>
+            </div>
+            <div class="body">
+              <ul class="pl-list">
+                <li class="pl-i">
+                  <div class="pl-chk">
+                    <svg width="12" height="12" viewBox="0 0 12 12" fill="none">
+                      <path
+                        d="M2 6l3 3 5-5"
+                        stroke="#2E7D32"
+                        stroke-width="1.5"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      />
+                    </svg>
+                  </div>
+                  I will not photograph or record work screens to share
+                  externally — with anyone
+                </li>
+                <li class="pl-i">
+                  <div class="pl-chk">
+                    <svg width="12" height="12" viewBox="0 0 12 12" fill="none">
+                      <path
+                        d="M2 6l3 3 5-5"
+                        stroke="#2E7D32"
+                        stroke-width="1.5"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      />
+                    </svg>
+                  </div>
+                  I will sanitise client data and company data before using any
+                  AI tool, every single time
+                </li>
+                <li class="pl-i">
+                  <div class="pl-chk">
+                    <svg width="12" height="12" viewBox="0 0 12 12" fill="none">
+                      <path
+                        d="M2 6l3 3 5-5"
+                        stroke="#2E7D32"
+                        stroke-width="1.5"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      />
+                    </svg>
+                  </div>
+                  I will verify AI training settings are off before using any
+                  tool for work
+                </li>
+                <li class="pl-i">
+                  <div class="pl-chk">
+                    <svg width="12" height="12" viewBox="0 0 12 12" fill="none">
+                      <path
+                        d="M2 6l3 3 5-5"
+                        stroke="#2E7D32"
+                        stroke-width="1.5"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      />
+                    </svg>
+                  </div>
+                  I will use the corridor test whenever I feel uncertain about a
+                  situation
+                </li>
+                <li class="pl-i">
+                  <div class="pl-chk">
+                    <svg width="12" height="12" viewBox="0 0 12 12" fill="none">
+                      <path
+                        d="M2 6l3 3 5-5"
+                        stroke="#2E7D32"
+                        stroke-width="1.5"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      />
+                    </svg>
+                  </div>
+                  I will speak up early — for myself, for my colleagues, and for
+                  clients whose data is at stake
+                </li>
+              </ul>
+              <div class="div"></div>
+              <div class="warn-b">
+                <svg
+                  width="18"
+                  height="18"
+                  viewBox="0 0 18 18"
+                  fill="none"
+                  style="flex-shrink: 0; margin-top: 2px"
+                >
+                  <path
+                    d="M9 2l7.5 13H1.5L9 2z"
+                    stroke="#BF360C"
+                    stroke-width="1.5"
+                    fill="none"
+                  />
+                  <path
+                    d="M9 8v4M9 14v.5"
+                    stroke="#BF360C"
+                    stroke-width="1.5"
+                    stroke-linecap="round"
+                  />
+                </svg>
+                <p>
+                  <strong
+                    >Questions are the most important part of this
+                    session.</strong
+                  >
+                  Nothing you ask will be judged. Only the questions left
+                  unasked create real risk. Please share anything on your mind.
                 </p>
               </div>
             </div>
@@ -890,35 +4046,134 @@
       </div>
     </main>
 
-    <footer class="btm-nav">
-      <button class="nbtn" id="pb">← Previous</button>
-      <div class="dots" id="dt"></div>
-      <button class="nbtn nbtn-p" id="nb">Next →</button>
-    </footer>
+    <nav class="btm-nav">
+      <button class="nbtn" id="prevBtn" onclick="goSlide(-1)" disabled>
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+          <path
+            d="M10 12L6 8l4-4"
+            stroke="currentColor"
+            stroke-width="1.5"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          />
+        </svg>
+        Back
+      </button>
+      <div class="dots" id="dots"></div>
+      <button class="nbtn nbtn-p" id="nextBtn" onclick="goSlide(1)">
+        Next
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+          <path
+            d="M6 12l4-4-4-4"
+            stroke="currentColor"
+            stroke-width="1.5"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          />
+        </svg>
+      </button>
+    </nav>
 
     <script>
-      // Basic slide navigation (placeholder)
-      const slides = document.querySelectorAll('.slide');
-      let currentSlide = 0;
-
-      function showSlide(n) {
-        slides.forEach(slide => slide.classList.remove('active'));
-        if (n >= slides.length) currentSlide = 0;
-        if (n < 0) currentSlide = slides.length - 1;
-        slides[currentSlide].classList.add('active');
-        document.getElementById('sc').textContent = (currentSlide + 1) + ' / ' + slides.length;
-        document.getElementById('pf').style.width = ((currentSlide + 1) / slides.length * 100) + '%';
+      const T = 17;
+      let cur = 1;
+      function buildDots() {
+        const c = document.getElementById("dots");
+        c.innerHTML = "";
+        for (let i = 1; i <= T; i++) {
+          const d = document.createElement("div");
+          d.className = "dot" + (i === 1 ? " active" : "");
+          d.onclick = () => goTo(i);
+          c.appendChild(d);
+        }
       }
-
-      document.getElementById('nb').addEventListener('click', () => {
-        currentSlide++;
-        showSlide(currentSlide);
+      function goTo(n) {
+        if (n < 1 || n > T) return;
+        document.getElementById("s" + cur).classList.remove("active");
+        cur = n;
+        document.getElementById("s" + cur).classList.add("active");
+        document.getElementById("pf").style.width = (cur / T) * 100 + "%";
+        document.getElementById("sc").textContent = cur + " / " + T;
+        document.querySelectorAll(".dot").forEach((d, i) => {
+          d.className = "dot" + (i + 1 === cur ? " active" : "");
+        });
+        document.getElementById("prevBtn").disabled = cur === 1;
+        const nb = document.getElementById("nextBtn");
+        nb.disabled = cur === T;
+        nb.innerHTML =
+          cur === T
+            ? "Finish"
+            : 'Next <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M6 12l4-4-4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      }
+      function goSlide(d) {
+        goTo(cur + d);
+      }
+      document.addEventListener("keydown", (e) => {
+        if (e.key === "ArrowRight" || e.key === " ") goSlide(1);
+        if (e.key === "ArrowLeft") goSlide(-1);
       });
-
-      document.getElementById('pb').addEventListener('click', () => {
-        currentSlide--;
-        showSlide(currentSlide);
-      });
+      function pickIb(el, id) {
+        document
+          .querySelectorAll("#" + id + " .ib-card")
+          .forEach((b) => b.classList.remove("picked"));
+        el.classList.add("picked");
+      }
+      const QA = {
+        q1: {
+          c: [2, 3],
+          m: [
+            "<strong>This is the most common mistake.</strong> \"They won't share it\" is a promise you can't keep on someone else's behalf. Once an image leaves your device via a personal app, it's beyond all firm controls — permanently.",
+            "<strong>Cropping helps, but isn't enough.</strong> The interface design, data layout, and product branding all carry information. The genuinely safe options are C and D: don't capture the screen at all.",
+            "<strong>Exactly right.</strong> No photo, no risk. Your enthusiasm about your work can absolutely be shared — the screen cannot. This single habit protects you, your company, and your clients whose data is at stake.",
+            "<strong>Best approach.</strong> Describe what was interesting without creating any digital record of it. Your ideas are yours to share — the data is not.",
+          ],
+        },
+        q2: {
+          c: [1, 2, 3],
+          m: [
+            '<strong>"HIPAA-compliant" doesn\'t mean what you might assume here.</strong> That claim usually refers to data storage, not AI training inputs. In case of medical softwares, Patient-identifiable data going into a third-party AI model raises its own HIPAA concerns. Never assume compliance without checking.',
+            "<strong>Excellent habit.</strong> Sanitising first is a strong default — even if settings turn out to be misconfigured, no sensitive data is exposed. The gold standard also includes verifying training settings (option D) for belt-and-braces protection.",
+            "<strong>Good instinct.</strong> Verifying training settings is essential. The full gold standard also involves anonymising the data first (option D) — so you have two independent layers of protection.",
+            "<strong>Perfect answer.</strong> Two layers: sanitise the content, then verify the settings. This is the approach we want everyone to make habitual — it takes about 30 seconds and protects everything.",
+          ],
+        },
+        q3: {
+          c: [1, 2, 3],
+          m: [
+            '<strong>This feels harmless — which is exactly what makes it a grey area.</strong> Internal clinical data from a meeting is confidential regardless of how informally it\'s requested. The framing ("rough idea," "nothing specific") doesn\'t change what the data is.',
+            "<strong>Correct.</strong> Internal data is confidential even when the request sounds completely reasonable. Protecting it isn't about being unhelpful — it's about being trustworthy and protecting your organisation.",
+            "<strong>Exactly right.</strong> That's the key distinction: public information (published studies, press releases, regulatory filings) is fine to reference. What was discussed in an internal meeting stays internal. That instinct is exactly what we're after.",
+            "<strong>The ideal response.</strong> Genuinely helpful AND protective of confidential data. A doctor or specialist can give proper, personalised guidance — which is actually much better for the person asking.",
+          ],
+        },
+        q4: {
+          c: [2],
+          m: [
+            "<strong>Not safe.</strong> Even without direct names, the post may reveal opportunity timing, product direction, and active market movement.",
+            "<strong>Still risky.</strong> Competitors may infer the client, sector, or deal stage from small details like setup, timing, captions, or visible equipment.",
+            "<strong>Correct.</strong> Early-stage demos and presales discussions should stay private unless authorised through the right channel.",
+            "<strong>Not recommended.</strong> Personal posts can still be seen, shared, screenshotted, and interpreted as signals about business activity.",
+          ],
+        },
+      };
+      function ansQ(el, qid, oid, idx) {
+        const opts = document.querySelectorAll("#" + oid + " .q-opt");
+        const fb = document.getElementById(qid + "fb");
+        opts.forEach((o) => (o.disabled = true));
+        const isC = QA[qid].c.includes(idx);
+        if (isC) {
+          el.classList.add("correct");
+        } else {
+          el.classList.add("incorrect");
+          QA[qid].c.forEach((ci) => {
+            if (opts[ci]) opts[ci].classList.add("reveal");
+          });
+        }
+        fb.className = "q-fb show " + (isC ? "good" : "bad");
+        fb.innerHTML = QA[qid].m[idx];
+      }
+      buildDots();
     </script>
   </body>
 </html>
