@@ -1325,7 +1325,7 @@
                       />
                     </svg>
                   </div>
-                  <div class="ib-ttl">Client/patient data</div>
+                  <div class="ib-ttl">Client/patient data (used in medical simulators)</div>
                   <div class="ib-sub">
                     Confidentiality, NDAs, data agreements
                   </div>
@@ -1712,7 +1712,7 @@
                   It's 6pm. You've just wrapped a productive day. Your partner
                   asks how work went, and you want to share an interesting chart
                   on your screen. You pick up your phone, take a photo, and send
-                  it via WhatsApp. The patient cohort label and your company's
+                  it via WhatsApp. The client cohort label and your company's
                   product name are visible in the corner.
                 </div>
               </div>
@@ -1732,7 +1732,7 @@
                   share it
                 </button>
                 <button class="q-opt" onclick="ansQ(this, 'q1', 'q1opts', 1)">
-                  I'd crop out the patient label first, then send — that makes
+                  I'd crop out the client label first, then send — that makes
                   it safe
                 </button>
                 <button class="q-opt" onclick="ansQ(this, 'q1', 'q1opts', 2)">
@@ -2443,7 +2443,7 @@
                 <div class="sc-lbl">The Situation</div>
                 <div class="sc-txt">
                   You're drafting a product update for a client. The document
-                  includes the client's organisation name, their patient count,
+                  includes the client's hospital/organisation name, their patient count,
                   and key clinical outcome metrics. You want to use an AI
                   writing tool to sharpen the language. What do you do?
                 </div>
@@ -2668,7 +2668,7 @@
                   </div>
                   <div class="cc-ttl">Sanitise before AI</div>
                   <div class="cc-txt">
-                    Replace names, patient IDs, and specifics with placeholders
+                    Replace names, client IDs, and specifics with placeholders
                     before using any AI tool. Every time.
                   </div>
                 </div>
@@ -2943,7 +2943,7 @@
                     <div class="ai-t">
                       M365 Copilot enterprise licences do not train on your
                       data. Confirm your licence type with IT before using for
-                      any patient or client data.
+                      any client data.
                     </div>
                   </div>
                 </div>
@@ -3123,8 +3123,7 @@
                       stroke-width="1.5"
                       stroke-linecap="round"
                     /></svg
-                  >Replace specific clinical metrics, patient counts, and
-                  outcome figures
+                  >Replace specific client data and clinical metrics in case of medical simulator
                 </li>
                 <li>
                   <svg
@@ -3541,7 +3540,7 @@
                       />
                     </svg>
                   </div>
-                  I will sanitise patient data and company data before using any AI
+                  I will sanitise client data and company data before using any AI
                   tool, every single time
                 </li>
                 <li class="pl-i">
@@ -3587,7 +3586,7 @@
                     </svg>
                   </div>
                   I will speak up early — for myself, for my colleagues, and for
-                  patients whose data is at stake
+                  clients whose data is at stake
                 </li>
               </ul>
               <div class="div"></div>
@@ -3706,14 +3705,14 @@
           m: [
             "<strong>This is the most common mistake.</strong> \"They won't share it\" is a promise you can't keep on someone else's behalf. Once an image leaves your device via a personal app, it's beyond all firm controls — permanently.",
             "<strong>Cropping helps, but isn't enough.</strong> The interface design, data layout, and product branding all carry information. The genuinely safe options are C and D: don't capture the screen at all.",
-            "<strong>Exactly right.</strong> No photo, no risk. Your enthusiasm about your work can absolutely be shared — the screen cannot. This single habit protects you, your company, and your patients whose data is at stake.",
+            "<strong>Exactly right.</strong> No photo, no risk. Your enthusiasm about your work can absolutely be shared — the screen cannot. This single habit protects you, your company, and your clients whose data is at stake.",
             "<strong>Best approach.</strong> Describe what was interesting without creating any digital record of it. Your ideas are yours to share — the data is not.",
           ],
         },
         q2: {
           c: [1, 2, 3],
           m: [
-            '<strong>"HIPAA-compliant" doesn\'t mean what you might assume here.</strong> That claim usually refers to data storage, not AI training inputs. Patient-identifiable data going into a third-party AI model raises its own HIPAA concerns. Never assume compliance without checking.',
+            '<strong>"HIPAA-compliant" doesn\'t mean what you might assume here.</strong> That claim usually refers to data storage, not AI training inputs. In case of medical softwares, Patient-identifiable data going into a third-party AI model raises its own HIPAA concerns. Never assume compliance without checking.',
             "<strong>Excellent habit.</strong> Sanitising first is a strong default — even if settings turn out to be misconfigured, no sensitive data is exposed. The gold standard also includes verifying training settings (option D) for belt-and-braces protection.",
             "<strong>Good instinct.</strong> Verifying training settings is essential. The full gold standard also involves anonymising the data first (option D) — so you have two independent layers of protection.",
             "<strong>Perfect answer.</strong> Two layers: sanitise the content, then verify the settings. This is the approach we want everyone to make habitual — it takes about 30 seconds and protects everything.",
